@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Victoria y derrota</title>
+<meta name="description" content="Lección interactiva de Escuela Sabática para niños: Victoria y derrota (Josué 6; 7; 8). Incluye la historia ilustrada con escenas para tocar, juego del versículo para memorizar, ordenar la historia, preguntas, el acertijo de la semana y una misión semanal, con ayudas y pistas. Copito, un corderito mascota, anima a orar, leer la Biblia y conocer a Dios.">
+<meta name="theme-color" content="#14234a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%E2%AD%90%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Escuela Sabática · Intermediarios">
+<meta property="og:title" content="Lección 4: Victoria y derrota">
+<meta property="og:description" content="Lección interactiva de Escuela Sabática para niños: Alcanzamos el éxito en el servicio cuando seguimos los planes de Dios. Historia ilustrada, juegos y la mascota Copito.">
+<meta property="og:url" content="https://ricardovs90.github.io/intermediarios-2027-1/leccion-4/">
+<meta property="og:image" content="https://ricardovs90.github.io/intermediarios-2027-1/leccion-4/portada-whatsapp.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Portada de la lección 4, Victoria y derrota">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: cálido, alegre, de aula infantil; frases cortas y preguntas directas.
+   IDEA: una noche estrellada sobre Belén, como el cielo que vieron los pastores; cada sección es un "pergamino" bajo la estrella.
+   PICTURE: las ilustraciones originales del folleto, a lo ancho, con puntos brillantes para tocar; Copito el corderito siempre a mano.
+   COLOUR and TYPE: azul noche #14234a, oro de estrella #f6b928, tierra de establo #c8743a, pergamino #fff7e6; Baloo 2 + Nunito.
+   LAYOUT: bandas a todo el ancho que alternan noche y pergamino; contenido hasta 1000px; todo apila en el teléfono. */
+:root{color-scheme:light dark;--night:#14234a;--night2:#0d1834;--gold:#f6b928;--earth:#c8743a;--grass:#3f8f4a;
+--bg:light-dark(#fff7e6,#121a30);--card:light-dark(#ffffff,#1c2747);--ink:light-dark(#1f2340,#f3efe4);--soft:light-dark(#5b5f78,#b9bdd3);--line:light-dark(#ecdcbc,#2d3a62)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2",Nunito,sans-serif;line-height:1.05;text-wrap:balance;margin:0 0 .4em}
+h2{font-size:clamp(30px,5vw,44px)}h3{font-size:22px}
+.band{padding:clamp(32px,5vw,64px) max(5vw,16px)}.wrap{max-width:1000px;margin:0 auto}
+.btn{font:800 17px Nunito,sans-serif;min-height:46px;padding:10px 18px;border-radius:999px;border:0;background:var(--gold);color:#2a1d00;cursor:pointer;box-shadow:0 3px 0 #b8840d}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 #b8840d}.btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.card{background:var(--card);border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(20,35,74,.12)}
+.night{background:radial-gradient(ellipse at 70% 0%,#2b4183 0%,var(--night) 50%,var(--night2) 100%);color:#fff7e6}
+.lbl{font-weight:800;color:var(--earth);font-size:15px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;overflow:hidden;padding-bottom:0}
+.stars{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(2px 2px at 12% 20%,#fff,transparent),radial-gradient(1.5px 1.5px at 30% 60%,#fff,transparent),radial-gradient(2px 2px at 55% 15%,#ffe9a8,transparent),radial-gradient(1.5px 1.5px at 80% 40%,#fff,transparent),radial-gradient(2px 2px at 92% 10%,#fff,transparent),radial-gradient(1.5px 1.5px at 45% 35%,#fff,transparent)}
+.hgrid{position:relative;display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+.tag{display:inline-block;background:var(--gold);color:#2a1d00;font:800 16px "Baloo 2",sans-serif;padding:2px 14px;border-radius:999px;margin-bottom:10px}
+.hero h1{font-size:clamp(42px,8vw,76px);color:#fff}
+.hero p{max-width:640px;margin:.2em 0 1em;color:#e8e4f5}
+.msg{display:inline-block;background:rgba(255,255,255,.1);border:2px dashed var(--gold);border-radius:16px;padding:10px 16px;font-weight:800;color:#ffe6a3}
+.heroimg{margin-top:20px;border-radius:24px 24px 0 0;overflow:hidden;line-height:0;box-shadow:0 -10px 40px rgba(246,185,40,.25)}
+.heroimg img{width:100%;height:auto;display:block}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}.nav a{color:#fff7e6;font-weight:800;text-decoration:none;font-size:15px;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.12)}
+</style>
+<header class="band night hero" id="inicio">
+ <div class="stars"></div>
+ <div class="wrap hgrid">
+  <div>
+   <span class="tag">Lección 4 · Primer trimestre 2027</span>
+   <h1>Victoria y derrota</h1>
+   <p>Las cartas entre Baram y su papá continúan. Ahora el pueblo de Dios tiene que conquistar ciudades amuralladas… ¿Será siempre tan fácil? <b>Josué 6; 7; 8</b></p>
+   <span class="msg">⭐ Alcanzamos el éxito en el servicio cuando seguimos los planes de Dios.</span>
+   <nav class="nav" aria-label="Secciones">
+    <a href="#historia">Historia</a><a href="#versiculo">Versículo</a><a href="#ordena">Ordena</a><a href="#preguntas">Preguntas</a><a href="#acertijo">Acertijo</a><a href="#mision">Misión</a><a href="#comparte">Comparte</a><a href="#resumen">Resumen</a>
+   </nav>
+  </div>
+  <div class="heroimg"><img src="img/escena-1.jpg" alt="El pueblo marcha alrededor de las enormes murallas de Jericó"></div>
+ </div>
+</header>
+
+<style>
+.scenes{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
+.scene{flex:0 0 100%;scroll-snap-align:start}
+.pic{position:relative;border-radius:20px;overflow:hidden;line-height:0;border:4px solid var(--line)}
+.pic img{width:100%;height:auto;display:block}
+.hs{font-size:0;position:absolute;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;border:0;background:transparent;padding:0;cursor:pointer;display:grid;place-items:center}
+.hs::before{content:'✦';width:30px;height:30px;border-radius:50%;border:2px solid #fff;background:var(--gold);color:#2a1d00;font:800 15px/26px "Baloo 2";animation:pulse 2s infinite;box-shadow:0 0 0 0 rgba(246,185,40,.7)}
+.hs.seen::before{animation:none;background:#fff;content:'✓'}
+.hideh .hs{display:none}
+@keyframes pulse{70%{box-shadow:0 0 0 14px rgba(246,185,40,0)}100%{box-shadow:0 0 0 0 rgba(246,185,40,0)}}
+.tip{min-height:56px;margin:12px 0;padding:12px 16px;border-radius:14px;background:light-dark(#fff1cf,#2a3558);font-weight:700}
+.story p{margin:.5em 0}.think{border-left:5px solid var(--gold);padding-left:14px;font-style:italic;color:var(--soft)}
+.ref{color:var(--earth);font-weight:800;text-decoration:underline dotted;text-underline-offset:3px;cursor:pointer;border-radius:6px}.ref::before{content:"📖\00a0"}.ref:focus-visible{outline:3px solid var(--gold)}.night .ref,.lc .ref{color:var(--gold)}.bubble .ref,.mbox .ref,.day .ref,.card .ref{color:var(--earth)}
+.sref{margin:4px 0 8px}.bv{font-size:18px;line-height:1.7}.bv sup{color:var(--earth);font-weight:800;margin-right:3px}
+.snav{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:10px}
+.dots{display:flex;gap:8px}.dots span{width:12px;height:12px;border-radius:50%;background:var(--line)}.dots span.on{background:var(--gold)}
+</style>
+<section class="band" id="historia">
+ <div class="wrap">
+  <h2>La historia en 3 escenas</h2>
+  <div class="row" style="justify-content:space-between"><p class="lbl" style="margin:0">Toca los círculos brillantes ✦ para descubrir detalles, y cualquier cita 📖 para leerla en la Biblia.</p><button class="btn ghost" id="htog">Ocultar círculos</button></div><p class="think" style="margin-top:14px">💭 Como la semana pasada, imagina que esperas a tu papá, que está ayudando a unos amigos a mudarse. Ahora te enteras de que también tiene que ayudarlos a conquistar algunas ciudades. Sigue leyendo las cartas entre Baram y su padre. <b>(Josué 6; 7; 8; Patriarcas y profetas, pp. 521-537)</b></p>
+  <div class="scenes" id="scenes"></div>
+  <div class="snav"><button class="btn ghost" id="prev">← Anterior</button><div class="dots" id="dots"></div><button class="btn" id="next">Siguiente →</button></div>
+ </div>
+</section>
+
+<style>
+.verse{font:800 clamp(20px,3vw,26px)/1.4 "Baloo 2",sans-serif}
+.blank{display:inline-block;min-width:3.2em;border-bottom:3px solid var(--gold);text-align:center;color:var(--earth)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.chip{font:800 16px Nunito;min-height:44px;padding:8px 14px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.chip.ok{background:#d9f2dc;border-color:var(--grass);color:#1b4d23}.chip.bad{animation:shake .3s}.chip[disabled]{opacity:.35}
+@keyframes shake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.help{font:800 15px Nunito;min-height:44px;padding:8px 14px;border-radius:999px;border:2px solid #7b5cd6;background:light-dark(#f1ecff,#2b2550);color:light-dark(#4b2fa8,#d9ccff);cursor:pointer}
+.chip.hint{border-color:var(--gold);box-shadow:0 0 0 4px rgba(246,185,40,.6);animation:pulse 1.2s infinite}
+.hintbox{margin:10px 0 0;padding:10px 14px;border-radius:12px;background:light-dark(#f1ecff,#2b2550);font-weight:700}
+.hintbox:empty{display:none}
+.order li.hint{border-color:var(--gold);box-shadow:0 0 0 3px rgba(246,185,40,.5)}
+</style>
+<section class="band night" id="versiculo">
+ <div class="wrap">
+  <h2>Versículo para memorizar</h2>
+  <div class="card" style="color:var(--ink)">
+   <p class="lbl">Proverbios 3:5 · Toca las palabras en el orden correcto</p>
+   <p class="verse" id="vtext"></p>
+   <div class="chips" id="vchips"></div>
+   <div class="row"><button class="help" data-help="v">❓ ¿Cómo se juega?</button><button class="help" id="vhint">💡 Pista</button><button class="btn ghost" id="vreset">Empezar de nuevo</button><span id="vmsg" style="font-weight:800"></span></div><p class="hintbox" id="vhb"></p>
+  </div>
+ </div>
+</section>
+
+<style>
+.order{list-style:none;padding:0;margin:14px 0;display:grid;gap:8px}
+.order li{display:flex;gap:10px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:8px 10px}
+.order li b{flex:none;width:34px;height:34px;border-radius:50%;background:var(--gold);color:#2a1d00;display:grid;place-items:center}
+.order li span{flex:1}.order li button{flex:none;width:44px;height:44px;border-radius:12px;border:0;background:var(--line);color:var(--ink);font-size:18px;cursor:pointer}
+.order.done li{border-color:var(--grass)}
+</style>
+<section class="band" id="ordena">
+ <div class="wrap">
+  <h2>Ordena la historia</h2>
+  <p>Usa las flechas para poner los sucesos en el orden en que ocurrieron.</p>
+  <ol class="order" id="olist"></ol>
+  <div class="row"><button class="btn" id="ocheck">¡Revisar!</button><button class="help" data-help="o">❓ ¿Cómo se juega?</button><button class="help" id="ohint">💡 Pista</button><span id="omsg" style="font-weight:800"></span></div><p class="hintbox" id="ohb"></p>
+ </div>
+</section>
+
+<style>
+.qopts{display:grid;gap:8px;margin:12px 0}
+.qopt{text-align:left;font:700 17px Nunito;min-height:48px;padding:10px 14px;border-radius:14px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.qopt.ok{background:#d9f2dc;border-color:var(--grass);color:#1b4d23}.qopt.no{background:#fbe0dc;border-color:#d0533f;color:#7a2216}
+.bar{height:12px;border-radius:99px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:var(--gold);transition:width .4s}
+</style>
+<section class="band" id="preguntas" style="background:light-dark(#fdeccc,#18223f)">
+ <div class="wrap">
+  <h2>¿Cuánto recuerdas?</h2>
+  <div class="card" id="quiz"></div>
+ </div>
+</section>
+
+<style>
+.cw{display:grid;gap:12px;margin:14px 0}
+.cw label{display:grid;gap:4px;font-weight:700}
+.cells{display:flex;gap:4px;flex-wrap:wrap}
+.cells input{width:44px;height:48px;text-align:center;font:800 22px "Baloo 2";text-transform:uppercase;border:2px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+.cells.ok input{border-color:var(--grass);background:#d9f2dc;color:#1b4d23}
+.col{font:700 18px/1.6 Nunito;background:var(--card);border-radius:16px;padding:16px;border:2px dashed var(--line)}
+</style>
+<section class="band" id="acertijo">
+ <div class="wrap">
+  <h2>Acertijo: amigos de un Dios viviente</h2>
+  <p>Busca cada palabra del versículo en la sopa de letras. Las palabras cambian de dirección y casi ninguna va en línea recta. La primera letra de cada palabra está al lado de la última letra de la palabra anterior: ¡puedes seguirlas todas sin levantar el dedo!</p>
+  <p class="col" style="margin:10px 0">“<span id="gv"></span>” (Juan 15:14)</p>
+  <p class="lbl" id="gnext" style="margin:6px 0"></p>
+  <div class="gwrap"><div class="grid" id="grid" style="grid-template-columns:repeat(11,minmax(0,1fr))"></div></div>
+  <div class="row" style="margin-top:12px"><button class="help" data-help="c">❓ ¿Cómo se juega?</button><button class="help" id="chint">💡 Pista</button><button class="help" id="gundo">↩️ Deshacer</button><button class="btn ghost" id="greset">Empezar de nuevo</button><span id="amsg" style="font-weight:800"></span></div><p class="hintbox" id="chb"></p>
+ </div>
+<style>.gwrap{max-width:560px}.grid{display:grid;gap:2px;background:#1d5c3f;padding:3px;border-radius:10px}.gc{aspect-ratio:1;border:0;padding:0;background:#c8e8bd;color:#262e8a;font:800 clamp(12px,3.2vw,20px) "Baloo 2",sans-serif;display:grid;place-items:center;border-radius:3px;cursor:pointer;min-width:0}.gc.dk{background:#1d5c3f;cursor:default}.gc.on{background:#fff2b8}.gc.w1{background:#ffe08a}.gc.w2{background:#bfe3ff}.gc.w3{background:#ffc9d9}.gc.w4{background:#d6f5c9}.gc.st{box-shadow:inset 0 0 0 3px #f6b928}.gc.en{box-shadow:inset 0 0 0 3px #4ab0f0}.gc.hint{box-shadow:inset 0 0 0 3px #f6b928;animation:pulse 1.2s infinite}.gc.bad{animation:shake .3s}
+.sect{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:10px;margin:12px 0}.sect>div{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:10px}.sect .chip{margin:3px}.board{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0;font:800 18px "Baloo 2",sans-serif}.board span{min-width:2.4em;border-bottom:3px solid var(--gold);text-align:center;padding:0 4px;color:var(--earth)}.board span.now{background:light-dark(#fff1cf,#2a3558)}
+.tbl{display:grid;gap:4px;margin:10px 0}.tbl span{min-height:44px;display:grid;place-items:center;background:light-dark(#fbe3ef,#3a2a45);border-radius:8px;font:800 15px Nunito;color:var(--ink);text-align:center;padding:2px}.tbl span.now{outline:3px solid var(--gold)}
+.seq{display:flex;flex-wrap:wrap;gap:5px;margin:12px 0}.seq .chip{min-width:44px;font:800 18px "Baloo 2"}.seq.lines .chip{width:100%;text-align:left;font:800 17px Nunito;letter-spacing:.5px}.ans{font:800 20px/1.4 "Baloo 2",sans-serif;color:var(--earth);min-height:1.4em}
+.key{display:flex;flex-wrap:wrap;gap:4px;margin:10px 0}.key span{display:grid;place-items:center;min-width:46px;padding:4px 6px;border-radius:8px;background:var(--card);border:1px solid var(--line);font:800 14px Nunito;line-height:1.3;text-align:center}.key b{color:var(--earth);font-size:18px}.code{display:flex;flex-wrap:wrap;gap:10px 12px;margin:14px 0}.cw2{display:grid;gap:4px}.cw2 code{font:800 20px "Baloo 2","Segoe UI Symbol","Noto Sans Symbols 2",sans-serif;color:var(--earth);letter-spacing:1px;text-align:center}.cw2 input{font:800 17px Nunito;padding:6px;border-radius:10px;border:2px solid var(--line);background:var(--card);color:var(--ink);text-align:center}.cw2.ok input{border-color:var(--grass);background:#d9f2dc;color:#1b4d23}
+.xw{display:grid;gap:2px;background:#2b3c8c;padding:3px;border-radius:10px;max-width:420px}.xw .gc{background:#2b3c8c;cursor:default}.xw .gc.sl{background:#dfe6fb;cursor:pointer;color:#c0392b}.xw .gc.sl.on{background:#fff7d6}.chip.sel{border-color:var(--gold);background:light-dark(#fff1cf,#3a3a20)}</style></section>
+
+<style>
+.days{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr));gap:12px;margin-top:14px}
+.day{background:var(--card);border-radius:18px;padding:14px 16px;border:3px solid var(--line);display:flex;flex-direction:column;gap:6px}
+.day h3{margin:0;color:var(--earth)}.day p{margin:0;font-size:16px}
+.day.done{border-color:var(--grass);background:light-dark(#eef9ef,#1d3527)}
+.day button{align-self:flex-start;margin-top:auto}
+</style>
+<section class="band night" id="mision">
+ <div class="wrap">
+  <h2>Misión de la semana</h2>
+  <p>Cada día que completes, Copito recibe estrellas. ¡Llega a 30 ⭐ para que brille como la estrella de Belén!</p>
+  <div class="days" id="days" style="color:var(--ink)"></div>
+ </div>
+</section>
+
+<style>
+.share{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:start}
+@media(max-width:700px){.share{grid-template-columns:minmax(0,1fr)}}
+.share textarea,.share input{width:100%;font:16px Nunito;padding:12px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink)}
+.post{background:linear-gradient(160deg,#1e3268,#14234a);color:#fff7e6;border-radius:22px;padding:24px;min-height:220px;position:relative;overflow:hidden}
+.post .big{font:800 26px/1.15 "Baloo 2";color:var(--gold)}.post .s{position:absolute;right:16px;top:10px;font-size:40px}
+footer{font-size:14px;color:var(--soft);text-align:center;padding:28px 16px 120px}
+</style>
+<section class="band" id="comparte">
+ <div class="wrap">
+  <h2>Una trompeta de triunfo</h2>
+  <p>Jericó cayó porque el pueblo siguió el plan de Dios. Escribe una tarjeta para animar a alguien a confiar en los planes de Dios.</p>
+  <div class="share">
+   <div style="display:grid;gap:10px">
+    <label class="lbl" for="sto">Para:</label><input id="sto" placeholder="Nombre de tu amigo o familiar">
+    <label class="lbl" for="smsg">Tu mensaje:</label><textarea id="smsg" rows="4">Los planes de Dios siempre son los mejores. ¡Confiemos en él de todo corazón!</textarea>
+    <label class="lbl" for="sfrom">De:</label><input id="sfrom" placeholder="Tu nombre">
+    <div class="row"><button class="btn" id="scopy">Copiar mensaje</button><span id="smsgok" style="font-weight:800"></span></div>
+   </div>
+   <div class="post" aria-live="polite"><span class="s">🎺</span><div class="big" id="pto">¡Hola!</div><p id="pmsg"></p><p style="font-style:italic">“Confía en el Señor de todo corazón…” Proverbios 3:5</p><p id="pfrom" style="font-weight:800"></p></div>
+  </div>
+ </div>
+</section>
+<style>
+.sum{position:relative;overflow:hidden;text-align:center}
+.sum .stars{opacity:.9}
+.bigstar{width:90px;height:90px;margin:0 auto 6px;filter:drop-shadow(0 0 18px rgba(246,185,40,.8));animation:glow 3s ease-in-out infinite}
+@keyframes glow{50%{transform:scale(1.08)}}
+.sum h2{color:#fff}.sum .lead{max-width:640px;margin:0 auto 26px;color:#e8e4f5;font-size:18px}
+.learn{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;text-align:left;position:relative}
+.lc{flex:1 1 280px;max-width:420px;background:rgba(255,255,255,.08);border:1px solid rgba(246,185,40,.35);border-radius:20px;padding:18px}
+.lc .n{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--gold);color:#2a1d00;font:800 22px "Baloo 2";margin-bottom:8px}
+.lc h3{color:#ffe6a3;margin:0 0 4px}.lc p{margin:0;color:#f3efe4;font-size:16px}
+.heart{margin:28px auto 0;max-width:680px;background:#fff7e6;color:#1f2340;border-radius:24px;padding:24px;position:relative}
+.heart .k{font:800 clamp(22px,3.4vw,30px)/1.2 "Baloo 2";color:var(--earth);margin:0 0 10px}
+.pray{font-style:italic;font-size:18px;line-height:1.7;margin:10px 0 16px}
+</style>
+<section class="band night sum" id="resumen">
+ <div class="stars"></div>
+ <div class="wrap" style="position:relative">
+  <svg class="bigstar" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4l12 30 32 3-24 21 7 32-27-17-27 17 7-32L6 37l32-3z" fill="#f6b928"/><path d="M50 4l12 30 32 3-24 21 7 32-27-17z" fill="#ffd45e"/></svg>
+  <h2>Lo que aprendimos hoy</h2>
+  <p class="lead">Una victoria enorme en Jericó y una derrota amarga en Hai. La diferencia fue seguir o no el plan de Dios. Esto es lo que guardamos en el corazón:</p>
+  <div class="learn">
+   <div class="lc"><span class="n">1</span><h3>El plan de Dios funciona</h3><p>Marchar en silencio parecía raro, pero los muros cayeron porque siguieron el plan de Dios.</p></div>
+   <div class="lc"><span class="n">2</span><h3>Consultar a Dios primero</h3><p>En Hai, Josué no le preguntó a Dios antes de atacar, y perdieron.</p></div>
+   <div class="lc"><span class="n">3</span><h3>El pecado escondido daña</h3><p>Lo que Acán escondió trajo dolor a todo el pueblo. Es mejor confesar.</p></div>
+   <div class="lc"><span class="n">4</span><h3>Dios da otra oportunidad</h3><p>Después de arrepentirse, Dios les dio la victoria en Hai.</p></div>
+   <div class="lc"><span class="n">5</span><h3>Confía de todo corazón</h3><p>Confiar en Dios es mejor que confiar solo en lo que nosotros pensamos.</p></div>
+  </div>
+  <div class="heart">
+   <p class="k">“Confía en el Señor de todo corazón, y no en tu propia inteligencia.” <small style="font-size:16px">Proverbios 3:5</small></p>
+   <p class="lbl">Oremos juntos</p>
+   <p class="pray">Querido Dios: quiero seguir tus planes y no solo los míos. Ayúdame a preguntarte antes de decidir, y a no esconder nada de ti. Gracias por las victorias que me das. Amén.</p>
+   <button class="btn" id="fin">🙏 ¡Amén! Terminé la lección</button>
+  </div>
+ </div>
+</section>
+<footer>Ilustraciones: Guía de Estudio de la Biblia de la Escuela Sabática de Menores, Año D, 1.er trimestre, lección 4 (Justinen Creative Group). Textos bíblicos: Nueva Versión Internacional (NVI), como en el folleto. Las estrellas de Copito se guardan solo en este dispositivo.<br>Desarrollo: Rickelisoft · Lambaré, Paraguay · rickelisoft@gmail.com<style>.lnav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:16px}.lnav a{font-weight:800;color:var(--ink);text-decoration:none;min-width:44px;min-height:44px;display:grid;place-items:center;padding:0 12px;border-radius:999px;border:2px solid var(--line)}.lnav a.on{background:var(--gold);color:#2a1d00;border-color:var(--gold)}</style><nav class="lnav" aria-label="Lecciones del trimestre"><a href="../index.html">Inicio</a><a href="../leccion-1/index.html" class="" aria-label="Lección 1">1</a><a href="../leccion-2/index.html" class="" aria-label="Lección 2">2</a><a href="../leccion-3/index.html" class="" aria-label="Lección 3">3</a><a href="../leccion-4/index.html" class="on" aria-label="Lección 4">4</a><a href="../leccion-5/index.html" class="" aria-label="Lección 5">5</a><a href="../leccion-6/index.html" class="" aria-label="Lección 6">6</a><a href="../leccion-7/index.html" class="" aria-label="Lección 7">7</a><a href="../leccion-8/index.html" class="" aria-label="Lección 8">8</a><a href="../leccion-9/index.html" class="" aria-label="Lección 9">9</a><a href="../leccion-10/index.html" class="" aria-label="Lección 10">10</a><a href="../leccion-11/index.html" class="" aria-label="Lección 11">11</a><a href="../leccion-12/index.html" class="" aria-label="Lección 12">12</a><a href="../leccion-13/index.html" class="" aria-label="Lección 13">13</a></nav></footer>
+
+<style>
+.pet{position:fixed;right:max(12px,env(safe-area-inset-right));bottom:12px;z-index:20;display:flex;flex-direction:column;align-items:flex-end;gap:6px;pointer-events:none}
+.pet>*{pointer-events:auto}
+.bubble{max-width:270px;background:#fff;color:#1f2340;border-radius:18px 18px 4px 18px;padding:10px 14px;font-weight:700;font-size:15px;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.bubble[hidden]{display:none}
+.petrow{display:flex;align-items:flex-end;gap:8px}
+.acts{display:flex;flex-direction:column;gap:6px;transition:opacity .25s,transform .25s,visibility .25s;opacity:0;visibility:hidden;transform:translateX(16px) scale(.9);pointer-events:none}
+.pet.open .acts{opacity:1;visibility:visible;transform:none;pointer-events:auto}
+.pet:not(.open) .acts{position:absolute}
+.lamb::after{content:"";position:absolute;right:-2px;bottom:4px;width:18px;height:18px;border-radius:50%;background:var(--gold);border:2px solid #fff;box-shadow:0 0 0 0 rgba(246,185,40,.7);animation:pulse 2s infinite}
+.pet.open .lamb::after,.pet.seen .lamb::after{display:none}
+.act{font:800 14px Nunito;min-height:44px;padding:6px 12px;border-radius:999px;border:0;cursor:pointer;color:#fff;box-shadow:0 3px 10px rgba(0,0,0,.25)}
+.a1{background:#7b5cd6}.a2{background:var(--earth)}.a3{background:var(--grass)}
+.lamb{width:96px;height:96px;border:0;background:none;padding:0;cursor:pointer;position:relative}
+.lamb svg{width:100%;height:100%;overflow:visible}
+.lamb.hop svg{animation:hop .6s 2}@keyframes hop{50%{transform:translateY(-14px)}}
+.score{position:absolute;left:-6px;top:-6px;background:var(--gold);color:#2a1d00;font:800 13px Nunito;padding:2px 8px;border-radius:99px}
+.lamb .closed{display:none}.lamb.pray .closed{display:inline}.lamb.pray .open{display:none}
+.lamb .halo{opacity:0;transition:opacity .5s}.lamb.shine .halo{opacity:1}
+.modal{position:fixed;inset:0;z-index:30;background:rgba(10,15,35,.6);display:grid;place-items:center;padding:16px}
+.modal[hidden]{display:none}
+.mbox{background:var(--card);color:var(--ink);border-radius:24px;padding:22px;width:min(520px,100%);max-height:88vh;overflow:auto}
+.ring{font:800 44px "Baloo 2";color:var(--earth);text-align:center}
+.flip{display:grid;gap:8px}.fc{border:2px solid var(--line);border-radius:14px;padding:12px;cursor:pointer;background:var(--bg);text-align:left;font:700 16px Nunito;color:var(--ink);min-height:48px}
+@media(max-width:600px){.lamb{width:76px;height:76px}.act{font-size:13px;padding:6px 10px}.bubble{max-width:210px}}
+</style>
+<div class="pet" aria-live="polite">
+ <div class="bubble" id="bub">¡Hola! Soy <b>Copito</b> 🐑. <b>Tócame</b> y elige: orar, leer la Biblia o conocer más de Dios. ¡Así ganamos estrellas!</div>
+ <div class="petrow">
+  <div class="acts" id="acts">
+   <button class="act a1" data-m="orar">🙏 Orar</button>
+   <button class="act a2" data-m="leer">📖 Leer</button>
+   <button class="act a3" data-m="conocer">✨ Conocer a Dios</button>
+  </div>
+  <button class="lamb" id="lamb" aria-expanded="false" aria-controls="acts" aria-label="Copito, el corderito. Toca para ver Orar, Leer y Conocer a Dios">
+   <span class="score" id="score">0 ⭐</span>
+   <svg viewBox="0 0 100 100" aria-hidden="true">
+    <circle class="halo" cx="50" cy="44" r="46" fill="#f6b928" opacity=".35"/>
+    <ellipse cx="50" cy="90" rx="30" ry="5" fill="#000" opacity=".15"/>
+    <rect x="30" y="70" width="8" height="18" rx="4" fill="#4a3b36"/><rect x="62" y="70" width="8" height="18" rx="4" fill="#4a3b36"/>
+    <g fill="#fff" stroke="#e6dccb" stroke-width="2">
+     <circle cx="30" cy="62" r="14"/><circle cx="50" cy="66" r="16"/><circle cx="70" cy="62" r="14"/><circle cx="40" cy="52" r="13"/><circle cx="60" cy="52" r="13"/>
+     <circle cx="38" cy="26" r="9"/><circle cx="50" cy="22" r="10"/><circle cx="62" cy="26" r="9"/>
+    </g>
+    <ellipse cx="28" cy="38" rx="9" ry="5" fill="#f3c7b6" transform="rotate(-25 28 38)"/><ellipse cx="72" cy="38" rx="9" ry="5" fill="#f3c7b6" transform="rotate(25 72 38)"/>
+    <ellipse cx="50" cy="42" rx="17" ry="16" fill="#fbe6da"/>
+    <g class="open"><circle cx="43" cy="40" r="3.4" fill="#1f2340"/><circle cx="57" cy="40" r="3.4" fill="#1f2340"/><circle cx="44" cy="39" r="1.1" fill="#fff"/><circle cx="58" cy="39" r="1.1" fill="#fff"/></g>
+    <g class="closed" stroke="#1f2340" stroke-width="2.2" fill="none" stroke-linecap="round"><path d="M39 41q4 3 8 0"/><path d="M53 41q4 3 8 0"/></g>
+    <circle cx="38" cy="47" r="3" fill="#f5a6a6" opacity=".7"/><circle cx="62" cy="47" r="3" fill="#f5a6a6" opacity=".7"/>
+    <path d="M45 50q5 5 10 0" stroke="#1f2340" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M50 4l2.4 5 5.4.8-3.9 3.8.9 5.4-4.8-2.6-4.8 2.6.9-5.4-3.9-3.8 5.4-.8z" fill="#f6b928" class="halo"/>
+   </svg>
+  </button>
+ </div>
+</div>
+<div class="modal" id="modal" hidden><div class="mbox" role="dialog" aria-modal="true" aria-labelledby="mt"><h3 id="mt"></h3><div id="mb"></div><div class="row" style="justify-content:flex-end;margin-top:14px"><button class="btn ghost" id="mclose">Cerrar</button></div></div></div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let stars=store.get('ld4-stars',0);
+const lamb=$('#lamb'),bub=$('#bub');
+let bt;
+function say(t,ms=6000){bub.innerHTML=t;lk(bub);bub.hidden=false;clearTimeout(bt);if(ms)bt=setTimeout(()=>bub.hidden=true,ms)}
+function hop(){lamb.classList.remove('hop');void lamb.offsetWidth;lamb.classList.add('hop')}
+function paint(){$('#score').textContent=stars+' ⭐';lamb.classList.toggle('shine',stars>=30)}
+function add(n,t){stars+=n;store.set('ld4-stars',stars);paint();hop();say((t||'¡Bien hecho!')+` <b>+${n} ⭐</b>`+(stars>=30?'<br>¡Ya brillo como la estrella de Belén! ✨':''))}
+paint();
+const cheers=["¡Me encanta estar contigo! 🐑", "¿Sabías que el pueblo marchó en silencio seis días alrededor de Jericó?", "Rahab se salvó porque protegió a los espías de Dios.", "¿Ya le preguntaste hoy a Dios qué quiere que hagas?", "Toca 📖 y leamos juntos la Biblia."];
+let ci=0;const pet=document.querySelector('.pet');
+function menu(on){pet.classList.toggle('open',on);lamb.setAttribute('aria-expanded',on);if(on){pet.classList.add('seen');store.set('ld4-seen',true)}}
+if(store.get('ld4-seen',false))pet.classList.add('seen');
+lamb.onclick=()=>{hop();const on=!pet.classList.contains('open');menu(on);if(on)say(cheers[ci++%cheers.length]);else bub.hidden=true};
+
+/* Biblia interactiva */
+const BIB={};
+const BIBV='Nueva Versión Internacional (NVI)';
+const MEMREF='Proverbios 3:5';
+const BOOKS=Object.keys(BIB).map(k=>k.replace(/ \d+$/,'')).filter((v,i,a)=>a.indexOf(v)===i);
+const RX=new RegExp('(?:('+BOOKS.join('|')+')\\s+)?(\\d+):(\\d+)(?:-(\\d+))?','g');
+function verses(book,c,a,b){const ch=BIB[book+' '+c];if(!ch)return null;const out=[];for(let v=a;v<=(b||a);v++){if(!ch[v])return null;out.push([v,ch[v]])}return out}
+let refsRead=store.get('ld4-refs',[]);
+function lk(root){if(!root)return;const tw=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('.ref,button:not(.fc),textarea,input,script,style')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});const ns=[];while(tw.nextNode())ns.push(tw.currentNode);
+ for(const n of ns){const s=n.nodeValue;let m,last=0,lastBook=null,lastEnd=-99,frag=null;RX.lastIndex=0;
+  while((m=RX.exec(s))){let book=m[1];if(!book){if(lastBook&&m.index-lastEnd<=4&&/^(\s*(,|y)\s*)$/.test(s.slice(lastEnd,m.index)))book=lastBook;else continue}
+   const ref=`${book} ${m[2]}:${m[3]}${m[4]?'-'+m[4]:''}`;lastBook=book;lastEnd=m.index+m[0].length;
+   if(ref===MEMREF||!verses(book,+m[2],+m[3],m[4]?+m[4]:0))continue;
+   frag=frag||document.createDocumentFragment();frag.append(s.slice(last,m.index));const sp=document.createElement('span');sp.className='ref';sp.tabIndex=0;sp.setAttribute('role','button');sp.dataset.ref=ref;sp.textContent=m[0];frag.append(sp);last=lastEnd}
+  if(frag){frag.append(s.slice(last));n.replaceWith(frag)}}}
+function hasRef(ref){const m=ref.match(/^(.+) (\d+):(\d+)(?:-(\d+))?$/);return !!(m&&verses(m[1],+m[2],+m[3],m[4]?+m[4]:0))}
+function openRef(ref){const m=ref.match(/^(.+) (\d+):(\d+)(?:-(\d+))?$/);const vs=verses(m[1],+m[2],+m[3],m[4]?+m[4]:0);if(!vs)return;
+ open('📖 '+ref,`<p class="lbl">${BIBV}</p><div class="bv">${vs.map(([v,t])=>`<sup>${v}</sup>${t}`).join(' ')}</div><button class="btn" id="rdref" style="width:100%;margin-top:14px">${refsRead.includes(ref)?'✓ Ya lo leíste':'¡Lo leí!'}</button>`);
+ $('#rdref').onclick=()=>{const nw=!refsRead.includes(ref);if(nw){refsRead.push(ref);store.set('ld4-refs',refsRead)}close();if(nw)add(1,`¡Leíste ${ref} en la Biblia!`);else say('¡Qué bueno leerlo otra vez! 📖')}}
+document.addEventListener('click',e=>{const r=e.target.closest('[data-ref]');if(r){e.preventDefault();openRef(r.dataset.ref)}});
+document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.classList&&e.target.classList.contains('ref')){e.preventDefault();openRef(e.target.dataset.ref)}});
+
+/* Historia */
+const SC=[
+ {"img": "img/escena-1.jpg", "t": "1. Los muros de Jericó", "alt": "El pueblo marcha alrededor de las enormes murallas de Jericó", "p": ["“¡Baram! ¡Nunca vas a adivinar cómo Adonai conquistó Jericó por nosotros! Durante seis días marchamos en silencio alrededor de la ciudad. El séptimo día nos levantamos temprano y, en vez de dar una vuelta, ¡dimos siete!”.", "“En la séptima vuelta, los sacerdotes tocaron las trompetas y los soldados empezamos a gritar. ¡Imagínate el ruido de miles de hombres gritando y las trompetas sonando a la vez! Gritamos todavía más fuerte… ¡y los muros se derrumbaron!”.", "“Pasamos sobre los escombros y entramos a la ciudad por los cuatro costados. Solo se salvaron Rahab y su familia, porque ella había protegido a dos espías hebreos. Nos dijeron que la plata, el oro, el bronce y el hierro eran un tesoro para Adonai. Todo lo demás se quemó. No guardamos nada para nosotros. Abba”.", "Baram respondió: “¡Shalom, Abba! Me encantan tus historias. Estoy seguro de que todas las batallas serán tan fáciles como la de Jericó. ¡No tenemos que pelear! ¡Adonai pelea por nosotros! Escríbeme pronto. Baram”."], "q": "El plan de Dios para Jericó parecía extraño: marchar y gritar. ¿Alguna vez Dios te pidió algo que no entendías del todo?", "h": [[6, 11, "Seis días marcharon en silencio."], [35, 54, "El séptimo día dieron siete vueltas."], [65, 25, "¡Con las trompetas y los gritos, los muros cayeron!"], [94, 11, "Rahab y su familia se salvaron."]]},
+ {"img": "img/escena-2.jpg", "t": "2. Derrota en Hai", "alt": "Soldados israelitas huyen de los guerreros de la ciudad de Hai", "p": ["“¡Shalom, Baram! Tengo buenas y malas noticias. Las buenas: la ciudad de Hai fue destruida. Las malas: 36 de nuestros hombres murieron en la batalla y uno más en el campamento. Te explico lo que pasó”.", "“Sin pedirle consejo a Adonai, Josué envió 3.000 soldados a tomar Hai. Nuestro ejército avanzó, pero los hombres de Hai salieron y nos vencieron rápido. Treinta y seis de los nuestros murieron, y los demás huyeron como pudieron”.", "“Los que volvieron estaban confundidos, desanimados y tristes. No entendíamos por qué habíamos perdido después de la victoria de Jericó. Josué y los ancianos se quedaron todo el día ante el arca. Por fin, Adonai les mostró la causa: cuando cayeron los muros de Jericó, alguien se quedó con cosas que pertenecían a Adonai”."], "q": "Después de una gran victoria, el pueblo se confió y no consultó a Dios. ¿Por qué es importante orar también cuando todo parece fácil?", "h": [[19, 11, "Josué envió 3.000 soldados sin consultar a Dios."], [44, 11, "Los hombres de Hai los vencieron."], [60, 39, "Josué y los ancianos se quedaron todo el día ante el arca."], [77, 11, "Alguien había escondido cosas que eran de Dios."]]},
+ {"img": "img/escena-3.jpg", "t": "3. Victoria con el plan de Dios", "alt": "La ciudad de Hai arde mientras el ejército de Israel avanza", "p": ["“Josué nos aconsejó arrepentirnos, y al día siguiente Adonai señaló al culpable. Fue Acán: había tomado dinero, oro y un hermoso manto de Babilonia. Antes de que terminara el día, Acán y todas sus cosas fueron destruidos”.", "“Después, Adonai le dio instrucciones a Josué para atacar Hai otra vez. Treinta mil hombres se escondieron detrás de la ciudad. Al día siguiente, cinco mil fueron al lado oeste, y los demás acampamos frente a Hai”.", "“A la mañana siguiente, los soldados de Hai salieron a atacarnos y nosotros huimos, llevándolos lejos de la ciudad. Entonces Josué dio la señal, y los soldados escondidos salieron y quemaron la ciudad. Cuando vimos las llamas, nos dimos vuelta, y los que estaban escondidos atacaron también. Adonai estaba con nosotros y ese día nos entregó Hai”.", "“Baram, fue una lección amarga: sufrimos la derrota en Hai, pero no nos desanimamos. Siempre debemos buscar la voluntad de Adonai, ser cuidadosos y obedecer sus mandamientos. Cuídate, hijo. Volveré a casa tan pronto como pueda. Abba”."], "q": "El pecado de una persona afectó a todo el pueblo. ¿Cómo pueden nuestras decisiones afectar a los demás, para bien o para mal?", "h": [[6, 11, "Acán había escondido dinero, oro y un manto de Babilonia."], [35, 11, "Treinta mil hombres se escondieron detrás de la ciudad."], [56, 68, "Cuando vieron las llamas, el ejército se dio vuelta."], [60, 18, "“Siempre debemos buscar la voluntad de Adonai”."]]}
+];
+$('#scenes').innerHTML=SC.map((s,i)=>`<article class="scene" id="sc${i}"><div class="pic"><img src="${s.img}" alt="${s.alt}" loading="lazy">${s.h.map((h,j)=>`<button class="hs" style="left:${h[0]}%;top:${h[1]}%" data-s="${i}" data-h="${j}" aria-label="Detalle ${j+1}">✦</button>`).join('')}</div><div class="tip" id="tip${i}">Toca un ✦ para descubrir algo.</div><div class="story"><h3>${s.t}</h3>${s.b&&hasRef(s.b)?`<button class="btn ghost sref" data-ref="${s.b}">📖 Leer en la Biblia: ${s.b}</button>`:''}${s.p.map(x=>`<p>${x}</p>`).join('')}<p class="think">💭 ${s.q}</p></div></article>`).join('');
+$('#dots').innerHTML=SC.map(()=>'<span></span>').join('');
+const scn=$('#scenes');let cur=0,found=new Set();
+function go(i){cur=Math.max(0,Math.min(SC.length-1,i));scn.scrollTo({left:scn.clientWidth*cur,behavior:'smooth'});dots()}
+function dots(){document.querySelectorAll('#dots span').forEach((d,j)=>d.classList.toggle('on',j===cur))}
+scn.addEventListener('scroll',()=>{const i=Math.round(scn.scrollLeft/scn.clientWidth);if(i!==cur){cur=i;dots()}});
+$('#htog').onclick=e=>{const on=scn.classList.toggle('hideh');e.target.textContent=on?'Mostrar círculos':'Ocultar círculos'};
+$('#prev').onclick=()=>go(cur-1);$('#next').onclick=()=>go(cur+1);dots();
+document.addEventListener('keydown',e=>{if(e.target.closest('input,textarea'))return;if(!$('#modal').hidden)return;const r=$('#historia').getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0){if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1)}});
+scn.addEventListener('click',e=>{const b=e.target.closest('.hs');if(!b)return;const s=+b.dataset.s,h=+b.dataset.h;b.classList.add('seen');$('#tip'+s).textContent=SC[s].h[h][2];found.add(s+'-'+h);
+ const total=SC.reduce((a,x)=>a+x.h.length,0);if(found.size===total&&!store.get('ld4-hs',false)){store.set('ld4-hs',true);add(3,'¡Encontraste todos los detalles de la historia!')}});
+
+/* Versículo */
+const V=["“Confía", "en", "el", "Señor", "de", "todo", "corazón,", "y", "no", "en", "tu", "propia", "inteligencia”."];
+let vi=0;
+function vstart(){vi=0;const sh=V.map((w,i)=>[w,i]).sort(()=>Math.random()-.5);$('#vchips').innerHTML=sh.map(([w,i])=>`<button class="chip" data-w="${w}">${w}</button>`).join('');vdraw();$('#vmsg').textContent=''}
+function vdraw(){$('#vtext').innerHTML=V.map((w,i)=>i<vi?w:'<span class="blank">&nbsp;</span>').join(' ')+' <small>(Proverbios 3:5)</small>'}
+$('#vchips').onclick=e=>{const c=e.target.closest('.chip');if(!c||c.disabled)return;if(c.dataset.w===V[vi]){c.disabled=true;vi++;vdraw();if(vi===V.length){$('#vmsg').textContent='¡Lo lograste! Ahora dilo de memoria 🎉';if(!store.get('ld4-v',false)){store.set('ld4-v',true);add(5,'¡Armaste Proverbios 3:5!')}}}else{c.classList.remove('bad');void c.offsetWidth;c.classList.add('bad')}};
+$('#vreset').onclick=vstart;vstart();
+
+/* Ordenar */
+const EV=["El pueblo marcha en silencio alrededor de Jericó seis días.", "El séptimo día marchan siete veces y gritan.", "Los muros de Jericó se derrumban.", "Rahab y su familia se salvan.", "Sin consultar a Dios, Josué envía 3.000 soldados a Hai.", "Israel pierde la batalla de Hai.", "Dios revela que Acán se quedó con cosas de Jericó.", "Siguiendo el plan de Dios, Israel conquista Hai."];
+let ord=EV.map((_,i)=>i).sort(()=>Math.random()-.5);if(ord.every((k,i)=>k===i))ord.reverse();
+function odraw(){$('#olist').classList.remove('done');$('#olist').innerHTML=ord.map((k,i)=>`<li><b>${i+1}</b><span>${EV[k]}</span><button data-u="${i}" aria-label="Subir">▲</button><button data-d="${i}" aria-label="Bajar">▼</button></li>`).join('')}
+$('#olist').onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+(b.dataset.u??b.dataset.d),j=b.dataset.u!==undefined?i-1:i+1;if(j<0||j>=ord.length)return;[ord[i],ord[j]]=[ord[j],ord[i]];odraw();$('#omsg').textContent='';$('#ohb').textContent=''};
+$('#ocheck').onclick=()=>{const ok=ord.every((k,i)=>k===i);$('#omsg').textContent=ok?'¡Perfecto! Así ocurrió 🌟':'Casi... revisa otra vez.';if(ok){$('#olist').classList.add('done');if(!store.get('ld4-o',false)){store.set('ld4-o',true);add(3,'¡Ordenaste toda la historia!')}}};
+odraw();
+
+/* Preguntas */
+const Q=[
+ ["¿Cuántas veces marcharon alrededor de Jericó el séptimo día?", ["Una", "Tres", "Siete", "Doce"], 2],
+ ["¿Quién se salvó en Jericó?", ["El rey de Jericó", "Rahab y su familia", "Los soldados", "Nadie"], 1],
+ ["¿Por qué perdieron la primera batalla de Hai?", ["Porque eran pocos", "Porque alguien se quedó con cosas que eran de Dios y no consultaron a Dios", "Porque llovió", "Porque no tenían espadas"], 1],
+ ["¿Quién tomó las cosas prohibidas de Jericó?", ["Josué", "Caleb", "Acán", "Baram"], 2],
+ ["¿Qué aprendió Israel después de Hai?", ["Que no necesitaban a Dios", "Que siempre deben buscar la voluntad de Dios y obedecerla", "Que las batallas son fáciles", "Que hay que esconder el pecado"], 1]];
+let qi=0,qs=0,qh=0;
+const QH=["Escena 1: el mismo número del día.", "Escena 1: ella había protegido a los espías.", "Escena 2: hubo pecado escondido en el campamento.", "Escena 3: tomó dinero, oro y un manto de Babilonia.", "Escena 3: el papá de Baram lo dice al final."];
+function qdraw(){const box=$('#quiz');if(qi>=Q.length){box.innerHTML=`<h3>¡Terminaste! Acertaste ${qs} de ${Q.length}</h3><p>${qs===Q.length?'¡Eres un buen soldado de Dios! 🐑':'Vuelve a leer la historia y prueba otra vez.'}</p><button class="btn" id="qagain">Jugar otra vez</button>`;$('#qagain').onclick=()=>{qi=0;qs=0;qdraw()};if(qs===Q.length&&!store.get('ld4-q',false)){store.set('ld4-q',true);add(5,'¡Todas las respuestas correctas!')}return}
+ const [p,o]=Q[qi];box.innerHTML=`<div class="bar"><i style="width:${qi/Q.length*100}%"></i></div><p class="lbl" style="margin-top:12px">Pregunta ${qi+1} de ${Q.length}</p><h3>${p}</h3><div class="qopts">${o.map((x,i)=>`<button class="qopt" data-i="${i}">${x}</button>`).join('')}</div><div class="row"><button class="help" data-help="q">❓ ¿Cómo se juega?</button><button class="help" id="qhint">💡 Pista</button></div><p class="hintbox" id="qhb"></p>`;qh=0}
+$('#quiz').addEventListener('click',e=>{if(e.target.id!=='qhint')return;qh++;if(qh===1){$('#qhb').textContent='💡 '+QH[qi];say('Te doy una pista: '+QH[qi])}else{const w=[...document.querySelectorAll('.qopt')].filter(x=>!x.disabled&&+x.dataset.i!==Q[qi][2]);if(w.length>1){const x=w[Math.floor(Math.random()*w.length)];x.disabled=true;x.style.opacity=.35;$('#qhb').textContent='💡 Quité una respuesta incorrecta. ¡Ahora es más fácil!';say('Quité una respuesta que no es. ¡Tú puedes!')}else{$('#qhb').textContent='💡 Ya quedan solo dos opciones. ¡Piensa en la historia!'}}});
+$('#quiz').onclick=e=>{const b=e.target.closest('.qopt');if(!b||b.disabled)return;const ok=+b.dataset.i===Q[qi][2];document.querySelectorAll('.qopt').forEach(x=>{x.disabled=true;if(+x.dataset.i===Q[qi][2])x.classList.add('ok')});if(!ok)b.classList.add('no');else qs++;setTimeout(()=>{qi++;qdraw()},1100)};
+qdraw();
+
+/* Acertijo */
+const G=["TWDOZJFLNEV", "WJNMNROPCQR", "YBAPYQZAVVQ", "SMFJUKHPOSR", "EZYEWIVMNTS", "FLOJSWKIPEE", "KJOSPASZUYD", "IZGIMJKWSTE"],GW=["USTEDES", "SON", "MIS", "AMIGOS", "SI", "HACEN", "LO", "QUE", "YO", "LES", "MANDO"],GWD=["USTEDES", "SON", "MIS", "AMIGOS", "SI", "HACEN", "LO", "QUE", "YO", "LES", "MANDO"],GCH=true,GST=null,GEN=null;
+const GSEQ=[];GW.forEach((w,wi)=>[...w].forEach((ch,k)=>GSEQ.push({ch,wi,k})));
+let gp=[];
+const cell=(r,c)=>$(`#grid [data-r="${r}"][data-c="${c}"]`);
+const adj=(a,b)=>Math.max(Math.abs(a[0]-b[0]),Math.abs(a[1]-b[1]))===1;
+function okNext(path,rc){const k=path.length,s=GSEQ[k];if(!s||G[rc[0]][rc[1]]!==s.ch)return false;if(path.some(p=>p[0]===rc[0]&&p[1]===rc[1]))return false;
+ if(k===0)return !GST||(rc[0]===GST[0]&&rc[1]===GST[1]);const prev=path[k-1];const first=s.k===0;if(!first||GCH)return adj(prev,rc);return true}
+let dbud=0;function dfs(path,limit,top=true){if(top)dbud=0;if(++dbud>300000)return null;if(path.length>=limit)return path.length<GSEQ.length||!GEN||(path[path.length-1][0]===GEN[0]&&path[path.length-1][1]===GEN[1])?path.slice():null;
+ const k=path.length,s=GSEQ[k];let cand=[];if(k>0&&(s.k>0||GCH)){const p=path[k-1];for(let dr=-1;dr<=1;dr++)for(let dc=-1;dc<=1;dc++)if(dr||dc)cand.push([p[0]+dr,p[1]+dc])}else{for(let r=0;r<G.length;r++)for(let c=0;c<G[0].length;c++)cand.push([r,c])}
+ for(const rc of cand){if(rc[0]<0||rc[1]<0||rc[0]>=G.length||rc[1]>=G[0].length)continue;if(!okNext(path,rc))continue;path.push(rc);const r=dfs(path,limit,false);path.pop();if(r)return r}return null}
+function lim(k){if(GCH)return GSEQ.length;let e=k;while(e<GSEQ.length&&GSEQ[e].wi===GSEQ[Math.min(k,GSEQ.length-1)].wi)e++;return e}
+function gstart(){gp=[];let h='';for(let r=0;r<G.length;r++)for(let c=0;c<G[0].length;c++){const st=GST&&GST[0]===r&&GST[1]===c,en=GEN&&GEN[0]===r&&GEN[1]===c;h+=`<button class="gc${st?' st':''}${en?' en':''}" data-r="${r}" data-c="${c}" aria-label="Letra ${G[r][c]}">${G[r][c]}</button>`}$('#grid').innerHTML=h;gdraw();$('#amsg').textContent='';$('#chb').textContent=''}
+function gdraw(){document.querySelectorAll('#grid .gc').forEach(b=>b.classList.remove('on','w1','w2','w3','w4'));gp.forEach((p,i)=>{const s=GSEQ[i];cell(p[0],p[1]).classList.add(wordDone(s.wi)?'w'+(s.wi%4+1):'on')});
+ let n=0;$('#gv').innerHTML=GWD.map((w,wi)=>{const L=GW[wi].length;const d=Math.max(0,Math.min(L,gp.length-n));n+=L;return d===L?`<b>${w}</b>`:(d?`<b>${w.slice(0,d)}</b>`:'')+'_'.repeat(Math.max(0,[...w].length-d))}).join(' ');
+ if(gp.length>=GSEQ.length){$('#gnext').textContent='¡Completo!';return}const s=GSEQ[gp.length];$('#gnext').textContent=`Busca la letra “${s.ch}” de ${GWD[s.wi]}.`}
+function wordDone(wi){let c=0;GSEQ.forEach((s,i)=>{if(s.wi===wi&&i<gp.length)c++});return c===GW[wi].length}
+$('#grid').onclick=e=>{const b=e.target.closest('.gc');if(!b||gp.length>=GSEQ.length)return;const rc=[+b.dataset.r,+b.dataset.c];
+ if(okNext(gp,rc)){gp.push(rc);if(!dfs(gp.slice(),lim(gp.length))&&gp.length<GSEQ.length){gp.pop();b.classList.remove('bad');void b.offsetWidth;b.classList.add('bad');$('#chb').textContent='💡 Por ahí no se puede terminar la palabra. ¡Prueba otra letra!';return}
+  document.querySelectorAll('#grid .hint').forEach(x=>x.classList.remove('hint'));gdraw();$('#chb').textContent='';if(gp.length===GSEQ.length){$('#amsg').textContent="¡Lo lograste! 🎉";if(!store.get('ld4-c',false)){store.set('ld4-c',true);add(3,"¡Completaste la sopa de letras!")}}}
+ else{b.classList.remove('bad');void b.offsetWidth;b.classList.add('bad')}};
+$('#gundo').onclick=()=>{if(gp.length){gp.pop();gdraw()}};
+$('#greset').onclick=gstart;gstart();
+
+/* Misión */
+const D=[
+ ["Domingo", ["<b>Lee</b> la historia “Victoria y derrota”.", "<b>Comparte</b> la “trompeta de triunfo” que hiciste en la Escuela Sabática. Si no estuviste, piensa qué quiere Dios que hagas para servirle esta semana y compártelo con alguien.", "<b>Aprende:</b> comienza a aprender el versículo para memorizar.", "<b>Ora:</b> pide a Dios que te guíe para servirle siempre."]],
+ ["Lunes", ["<b>Lee</b> Josué 6.", "<b>Dibuja</b> un diagrama de cómo los israelitas rodearon Jericó.", "<b>Piensa:</b> ¿cuál fue la estrategia de Dios? ¿Detrás de qué “murallas” de tu vida te escondes? ¿Cómo podría Dios darte la victoria si sigues su plan?", "<b>Ora</b> para seguir fielmente las instrucciones de Dios."]],
+ ["Martes", ["<b>Lee</b> Josué 7.", "<b>Piensa:</b> ¿qué dos pecados hicieron perder la batalla de Hai? ¿Qué sentimientos muestra Dios cuando habla con Josué?", "<b>Escribe</b> en tu diario sobre una vez que pecaste y quisiste esconderlo. ¿Qué consecuencias tuvo?", "<b>Ora</b> para buscar el consejo de Dios antes de decidir."]],
+ ["Miércoles", ["<b>Lee</b> Josué 8:1-29.", "<b>Aprende:</b> sigue aprendiendo el versículo para memorizar.", "<b>Piensa:</b> ¿en qué se parecen o se diferencian el monumento de Gilgal (después del Jordán) y los montones de piedras de Josué 7:26 y 8:29?", "<b>Alaba</b> a Dios por las victorias espirituales que te da."]],
+ ["Jueves", ["<b>Lee</b> Josué 8:30-35.", "<b>Piensa</b> en cómo los israelitas enseñaban a sus hijos las historias y los mandamientos de Dios. ¿Se parece a cómo aprendiste tú de Dios?", "<b>Pregunta</b> a un adulto cómo buscó la dirección de Dios y qué pasó.", "<b>Ora:</b> agradece a Dios por la Biblia, donde encuentras sus consejos."]],
+ ["Viernes", ["<b>Recita</b> el versículo para memorizar.", "<b>Comenta</b> con tu familia alguna experiencia parecida a la de Jericó y a la de Hai.", "<b>Dramatiza</b> con tus hermanos la batalla de Jericó.", "<b>Canta</b> himnos de alabanza para adorar a Dios, como los israelitas.", "<b>Ora</b> para tener éxito en su servicio."]],
+ ["Sábado", ["<b>Realiza</b> el acertijo de la semana (en esta página, “Amigos de un Dios viviente”).", "<b>Comparte</b> en la Escuela Sabática lo que aprendiste."]]];
+let done=store.get('ld4-days',[]);
+function ddraw(){$('#days').innerHTML=D.map(([d,t],i)=>`<div class="day ${done.includes(i)?'done':''}"><h3>${d}</h3><ul style="margin:0;padding-left:18px;font-size:16px">${t.map(x=>`<li>${x}</li>`).join('')}</ul><button class="btn ${done.includes(i)?'ghost':''}" data-d="${i}">${done.includes(i)?'✓ ¡Hecho!':'Lo hice'}</button></div>`).join('');lk($('#days'))}
+$('#days').onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.d;if(done.includes(i)){done=done.filter(x=>x!==i);stars=Math.max(0,stars-2);store.set('ld4-stars',stars);paint()}else{done.push(i);add(2,`¡Misión del ${D[i][0].toLowerCase()} cumplida!`)}store.set('ld4-days',done);ddraw()};
+ddraw();
+
+/* Compartir */
+function sdraw(){$('#pto').textContent='¡Hola'+($('#sto').value?', '+$('#sto').value:'')+'!';$('#pmsg').textContent=$('#smsg').value;$('#pfrom').textContent=$('#sfrom').value?'Con cariño, '+$('#sfrom').value:''}
+['sto','smsg','sfrom'].forEach(id=>$('#'+id).addEventListener('input',sdraw));sdraw();
+$('#scopy').onclick=async()=>{const t=`${$('#pto').textContent}\n${$('#smsg').value}\n“Confía en el Señor de todo corazón, y no en tu propia inteligencia” (Proverbios 3:5).\n${$('#pfrom').textContent}`;try{await navigator.clipboard.writeText(t);$('#smsgok').textContent='¡Copiado!';if(!store.get('ld4-s',false)){store.set('ld4-s',true);add(2,'¡Tocas la trompeta del triunfo de Dios!')}}catch(e){$('#smsgok').textContent='No se pudo copiar; selecciona el texto de la tarjeta.'}};
+
+$('#fin').onclick=()=>{lamb.classList.add('pray');setTimeout(()=>lamb.classList.remove('pray'),2500);if(!store.get('ld4-fin',false)){store.set('ld4-fin',true);add(5,'¡Terminaste la lección! Con el plan de Dios caen los muros. 🎺')}else say('¡Amén! Que esta semana sigas los planes de Dios. 🐑')};
+
+['#inicio','#historia','#resumen .learn'].forEach(s=>document.querySelectorAll(s).forEach(lk));lk($('#days'));
+
+/* Ayudas y pistas */
+const HELP={v:['¿Cómo se juega? · Versículo','<p>Las palabras de Proverbios 3:5 están mezcladas. Tócalas <b>en el orden correcto</b>, una por una, y el versículo se irá formando arriba.</p><p>Si tocas una palabra equivocada, se sacude. ¡No pasa nada, prueba otra!</p><p>¿Te trabaste? Toca <b>💡 Pista</b>: la primera vez te digo cómo empieza la palabra; la segunda, la ilumino para ti.</p>'],
+ o:['¿Cómo se juega? · Ordena la historia','<p>Usa <b>▲</b> para subir y <b>▼</b> para bajar cada suceso, hasta que queden en el orden en que pasaron.</p><p>Cuando creas que está listo, toca <b>¡Revisar!</b></p><p>Con <b>💡 Pista</b> te muestro cuál está fuera de lugar y cuál debería ir ahí.</p>'],
+ q:['¿Cómo se juega? · Preguntas','<p>Lee la pregunta y toca la respuesta que creas correcta. Verde es correcto; rojo, incorrecto.</p><p><b>💡 Pista</b>: la primera vez te recuerdo en qué parte de la historia está la respuesta; la segunda, quito una respuesta equivocada.</p>'],
+ c:['¿Cómo se juega? · Acertijo','<p>Toca las letras del versículo <b>en orden</b>, una por una. Cada letra tiene que estar <b>pegada</b> a la anterior (arriba, abajo, a los costados o en diagonal), y las palabras pueden doblar.</p><p>La primera letra de cada palabra está pegada a la última letra de la palabra anterior.</p><p>Si te equivocas de camino, usa <b>↩️ Deshacer</b>. <b>💡 Pista</b> hace brillar la letra que sigue.</p>']};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-help]');if(b){const [t,x]=HELP[b.dataset.help];open(t,x)}});
+let vh=0;
+$('#vhint').onclick=()=>{if(vi>=V.length)return;const w=V[vi];vh++;document.querySelectorAll('.chip.hint').forEach(c=>c.classList.remove('hint'));
+ if(vh%2===1){const t=`La palabra que sigue empieza con “${w[0].toUpperCase()}” y tiene ${w.replace(/[,.]/g,'').length} letras.`;$('#vhb').textContent='💡 '+t;say(t)}
+ else{const c=[...document.querySelectorAll('.chip')].find(c=>!c.disabled&&c.dataset.w===w);if(c){c.classList.add('hint');c.scrollIntoView({block:'nearest',behavior:'smooth'})}$('#vhb').textContent='💡 ¡Mira la palabra que brilla!';say('¡Te ilumino la palabra que sigue! ✨')}};
+$('#vchips').addEventListener('click',()=>{vh=0;$('#vhb').textContent=''},true);
+$('#ohint').onclick=()=>{const i=ord.findIndex((k,j)=>k!==j);if(i<0){$('#ohb').textContent='💡 ¡Ya está todo en orden! Toca ¡Revisar!';return}
+ document.querySelectorAll('.order li').forEach((li,j)=>li.classList.toggle('hint',j===i));const t=`El suceso número ${i+1} no está en su lugar. Ahí va: “${EV[i]}”`;$('#ohb').textContent='💡 '+t;say('Mira el que brilla. '+t,8000)};
+$('#chint').onclick=()=>{if(gp.length>=GSEQ.length){$('#chb').textContent='💡 ¡Ya completaste todo!';return}const p=dfs(gp.slice(),GSEQ.length)||(GCH?null:dfs(gp.slice(),lim(gp.length)));document.querySelectorAll('#grid .hint').forEach(x=>x.classList.remove('hint'));if(!p){$('#chb').textContent='💡 Toca ↩️ Deshacer: por ese camino no se puede seguir.';return}const rc=p[gp.length];cell(rc[0],rc[1]).classList.add('hint');const t=`La “${GSEQ[gp.length].ch}” que sigue es la que brilla.`;$('#chb').textContent='💡 '+t;say(t)};
+
+/* Mascota: Orar, Leer, Conocer */
+const modal=$('#modal');
+function open(t,h){$('#mt').textContent=t;$('#mb').innerHTML=h;modal.hidden=false;$('#mclose').focus()}
+function close(){modal.hidden=true;lamb.classList.remove('pray');clearInterval(timer)}
+$('#mclose').onclick=close;modal.onclick=e=>{if(e.target===modal)close()};document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(!modal.hidden)close();else if(pet.classList.contains('open')){menu(false);bub.hidden=true;lamb.focus()}}});
+let timer;
+const PR={"gracias": ["Dar gracias", "Querido Dios, gracias por las victorias que me das. Gracias por..."], "pedir": ["Pedir dirección", "Señor, antes de decidir quiero preguntarte: ¿qué quieres que haga con...?"], "otros": ["Orar por alguien", "Padre celestial, ayuda a ___ a seguir tus planes..."]};
+const READ=[["Proverbios 3:5", "Confía en el Señor de todo corazón, y no en tu propia inteligencia.", "NVI"], ["Josué 8:8", "Quémenla tal como nos lo ordenó el Señor.", "NVI"], ["Juan 15:14", "Ustedes son mis amigos si hacen lo que yo les mando.", "NVI"]];
+const KNOW=[["Dios pelea por su pueblo", "En Jericó, los muros cayeron por el poder de Dios, no por la fuerza del ejército."], ["Dios salva a quien confía", "Rahab y su familia se salvaron porque confiaron en el Dios de Israel."], ["Dios ve lo escondido", "Nada se le oculta: él sabía lo que Acán había tomado."], ["Dios da nuevas oportunidades", "Después del arrepentimiento, guió a su pueblo a la victoria."], ["Dios nos llama amigos", "Jesús dice que somos sus amigos si hacemos lo que él manda (Juan 15:14)."]];
+let readSeen=store.get('ld4-read',[]),knowSeen=store.get('ld4-know',[]);
+document.querySelector('.acts').onclick=e=>{const m=e.target.closest('.act')?.dataset.m;if(!m)return;menu(false);
+ if(m==='orar'){open('🙏 Hablemos con Dios',`<p>¿Cómo quieres orar hoy?</p><div class="flip">${Object.entries(PR).map(([k,v])=>`<button class="fc" data-p="${k}">${v[0]}</button>`).join('')}</div><div id="pz"></div>`);
+  $('#mb').onclick=ev=>{const b=ev.target.closest('[data-p]');if(b){lamb.classList.add('pray');let s=30;$('#pz').innerHTML=`<p style="margin-top:14px"><b>Puedes empezar así:</b><br><i>${PR[b.dataset.p][1]}</i></p><p>Cierra los ojos y habla con Dios con tus propias palabras. Copito ora contigo.</p><div class="ring" id="pt">${s}</div><button class="btn" id="amen" style="width:100%">Amén</button>`;clearInterval(timer);timer=setInterval(()=>{s--;const el=$('#pt');if(el)el.textContent=s>0?s:'🙏';if(s<=0)clearInterval(timer)},1000);
+   $('#amen').onclick=()=>{close();add(3,'¡Amén! A Dios le encanta escucharte.')}}}}
+ if(m==='leer'){const i=readSeen.length%READ.length;const [r,t,vv]=READ[i];open('📖 Leamos la Biblia',`<p class="lbl">${r} (${vv||'NRV 2000'})</p><p class="verse">${t}</p><p>Léelo en voz alta. ¿Qué palabra te gustó más?</p><button class="btn" id="rd" style="width:100%">¡Lo leí!</button>`);
+  $('#rd').onclick=()=>{readSeen.push(i);store.set('ld4-read',readSeen);close();add(2,`¡Leíste ${r}! Vuelve a tocar 📖 para el siguiente.`)}}
+ if(m==='conocer'){open('✨ ¿Cómo es Dios?',`<p>Toca cada tarjeta para descubrir algo de Dios en esta historia.</p><div class="flip">${KNOW.map(([a,b],i)=>`<button class="fc" data-k="${i}"><b>${knowSeen.includes(i)?'✓ ':''}${a}</b><span ${knowSeen.includes(i)?'':'hidden'}><br>${b}</span></button>`).join('')}</div>`);lk($('#mb'));
+  $('#mb').onclick=ev=>{const b=ev.target.closest('[data-k]');if(!b)return;const i=+b.dataset.k;b.querySelector('span').hidden=false;if(!knowSeen.includes(i)){knowSeen.push(i);store.set('ld4-know',knowSeen);b.querySelector('b').textContent='✓ '+KNOW[i][0];add(1,KNOW[i][0]+'.')}}}
+};
+setTimeout(()=>bub.hidden=true,9000);
+}
+</script>
+</body>
+</html>
