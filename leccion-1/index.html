@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Servicio de espías</title>
+<meta name="description" content="Lección interactiva de Escuela Sabática para niños sobre los doce espías que exploraron Canaán y el valor de Caleb y Josué (Números 13). Incluye la historia ilustrada con escenas para tocar, juego del versículo Números 13:30, ordenar la historia, preguntas, el acertijo de la grilla y una misión semanal, con ayudas y pistas. Copito, un corderito mascota, anima a orar, leer la Biblia y conocer a Dios.">
+<meta name="theme-color" content="#14234a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%E2%AD%90%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Escuela Sabática · Intermediarios">
+<meta property="og:title" content="Lección 1: Servicio de espías">
+<meta property="og:description" content="Lección interactiva de Escuela Sabática para niños: los doce espías, Caleb y Josué (Números 13). Historia ilustrada, juegos y la mascota Copito.">
+<meta property="og:url" content="https://ricardovs90.github.io/intermediarios-2027-1/leccion-1/">
+<meta property="og:image" content="https://ricardovs90.github.io/intermediarios-2027-1/leccion-1/portada-whatsapp.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Portada de la lección 1, Servicio de espías">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: cálido, alegre, de aula infantil; frases cortas y preguntas directas.
+   IDEA: una noche estrellada sobre Belén, como el cielo que vieron los pastores; cada sección es un "pergamino" bajo la estrella.
+   PICTURE: las ilustraciones originales del folleto, a lo ancho, con puntos brillantes para tocar; Copito el corderito siempre a mano.
+   COLOUR and TYPE: azul noche #14234a, oro de estrella #f6b928, tierra de establo #c8743a, pergamino #fff7e6; Baloo 2 + Nunito.
+   LAYOUT: bandas a todo el ancho que alternan noche y pergamino; contenido hasta 1000px; todo apila en el teléfono. */
+:root{color-scheme:light dark;--night:#14234a;--night2:#0d1834;--gold:#f6b928;--earth:#c8743a;--grass:#3f8f4a;
+--bg:light-dark(#fff7e6,#121a30);--card:light-dark(#ffffff,#1c2747);--ink:light-dark(#1f2340,#f3efe4);--soft:light-dark(#5b5f78,#b9bdd3);--line:light-dark(#ecdcbc,#2d3a62)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2",Nunito,sans-serif;line-height:1.05;text-wrap:balance;margin:0 0 .4em}
+h2{font-size:clamp(30px,5vw,44px)}h3{font-size:22px}
+.band{padding:clamp(32px,5vw,64px) max(5vw,16px)}.wrap{max-width:1000px;margin:0 auto}
+.btn{font:800 17px Nunito,sans-serif;min-height:46px;padding:10px 18px;border-radius:999px;border:0;background:var(--gold);color:#2a1d00;cursor:pointer;box-shadow:0 3px 0 #b8840d}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 #b8840d}.btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.card{background:var(--card);border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(20,35,74,.12)}
+.night{background:radial-gradient(ellipse at 70% 0%,#2b4183 0%,var(--night) 50%,var(--night2) 100%);color:#fff7e6}
+.lbl{font-weight:800;color:var(--earth);font-size:15px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;overflow:hidden;padding-bottom:0}
+.stars{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(2px 2px at 12% 20%,#fff,transparent),radial-gradient(1.5px 1.5px at 30% 60%,#fff,transparent),radial-gradient(2px 2px at 55% 15%,#ffe9a8,transparent),radial-gradient(1.5px 1.5px at 80% 40%,#fff,transparent),radial-gradient(2px 2px at 92% 10%,#fff,transparent),radial-gradient(1.5px 1.5px at 45% 35%,#fff,transparent)}
+.hgrid{position:relative;display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+.tag{display:inline-block;background:var(--gold);color:#2a1d00;font:800 16px "Baloo 2",sans-serif;padding:2px 14px;border-radius:999px;margin-bottom:10px}
+.hero h1{font-size:clamp(42px,8vw,76px);color:#fff}
+.hero p{max-width:640px;margin:.2em 0 1em;color:#e8e4f5}
+.msg{display:inline-block;background:rgba(255,255,255,.1);border:2px dashed var(--gold);border-radius:16px;padding:10px 16px;font-weight:800;color:#ffe6a3}
+.heroimg{margin-top:20px;border-radius:24px 24px 0 0;overflow:hidden;line-height:0;box-shadow:0 -10px 40px rgba(246,185,40,.25)}
+.heroimg img{width:100%;height:auto;display:block}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}.nav a{color:#fff7e6;font-weight:800;text-decoration:none;font-size:15px;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.12)}
+</style>
+<header class="band night hero" id="inicio">
+ <div class="stars"></div>
+ <div class="wrap hgrid">
+  <div>
+   <span class="tag">Lección 1 · Primer trimestre 2027</span>
+   <h1>Servicio de espías</h1>
+   <p>¿Alguna vez Dios te pidió algo que necesitaba más valor del que sentías? Tal vez algo pequeño… pero que te dio miedo. Imagina que te piden ser ¡un espía! <b>Números 13</b></p>
+   <span class="msg">⭐ Podemos enfrentar riesgos con valor cuando servimos a Dios.</span>
+   <nav class="nav" aria-label="Secciones">
+    <a href="#historia">Historia</a><a href="#versiculo">Versículo</a><a href="#ordena">Ordena</a><a href="#preguntas">Preguntas</a><a href="#acertijo">Acertijo</a><a href="#mision">Misión</a><a href="#comparte">Comparte</a><a href="#resumen">Resumen</a>
+   </nav>
+  </div>
+  <div class="heroimg"><img src="img/escena-2-uvas.jpg" alt="Dos espías cargan un enorme racimo de uvas colgado de un palo"></div>
+ </div>
+</header>
+
+<style>
+.scenes{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
+.scene{flex:0 0 100%;scroll-snap-align:start}
+.pic{position:relative;border-radius:20px;overflow:hidden;line-height:0;border:4px solid var(--line)}
+.pic img{width:100%;height:auto;display:block}
+.hs{font-size:0;position:absolute;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;border:0;background:transparent;padding:0;cursor:pointer;display:grid;place-items:center}
+.hs::before{content:'✦';width:30px;height:30px;border-radius:50%;border:2px solid #fff;background:var(--gold);color:#2a1d00;font:800 15px/26px "Baloo 2";animation:pulse 2s infinite;box-shadow:0 0 0 0 rgba(246,185,40,.7)}
+.hs.seen::before{animation:none;background:#fff;content:'✓'}
+.hideh .hs{display:none}
+@keyframes pulse{70%{box-shadow:0 0 0 14px rgba(246,185,40,0)}100%{box-shadow:0 0 0 0 rgba(246,185,40,0)}}
+.tip{min-height:56px;margin:12px 0;padding:12px 16px;border-radius:14px;background:light-dark(#fff1cf,#2a3558);font-weight:700}
+.story p{margin:.5em 0}.think{border-left:5px solid var(--gold);padding-left:14px;font-style:italic;color:var(--soft)}
+.ref{color:var(--earth);font-weight:800;text-decoration:underline dotted;text-underline-offset:3px;cursor:pointer;border-radius:6px}.ref::before{content:"📖\00a0"}.ref:focus-visible{outline:3px solid var(--gold)}.night .ref,.lc .ref{color:var(--gold)}.bubble .ref,.mbox .ref,.day .ref,.card .ref{color:var(--earth)}
+.sref{margin:4px 0 8px}.bv{font-size:18px;line-height:1.7}.bv sup{color:var(--earth);font-weight:800;margin-right:3px}
+.snav{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:10px}
+.dots{display:flex;gap:8px}.dots span{width:12px;height:12px;border-radius:50%;background:var(--line)}.dots span.on{background:var(--gold)}
+</style>
+<section class="band" id="historia">
+ <div class="wrap">
+  <h2>La historia en 3 escenas</h2>
+  <div class="row" style="justify-content:space-between"><p class="lbl" style="margin:0">Toca los círculos brillantes ✦ para descubrir detalles, y cualquier cita 📖 para leerla en la Biblia.</p><button class="btn ghost" id="htog">Ocultar círculos</button></div><p class="think" style="margin-top:14px">💭 ¿Has sido llamado alguna vez por Dios para hacer algo que requiere ser más valiente de lo que te sientes? Tal vez fue algo pequeño, pero necesitaste valor. Mientras lees, imagina que te piden servir como espía. <b>(Números 13; Patriarcas y profetas, pp. 407-409)</b></p>
+  <div class="scenes" id="scenes"></div>
+  <div class="snav"><button class="btn ghost" id="prev">← Anterior</button><div class="dots" id="dots"></div><button class="btn" id="next">Siguiente →</button></div>
+ </div>
+</section>
+
+<style>
+.verse{font:800 clamp(20px,3vw,26px)/1.4 "Baloo 2",sans-serif}
+.blank{display:inline-block;min-width:3.2em;border-bottom:3px solid var(--gold);text-align:center;color:var(--earth)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.chip{font:800 16px Nunito;min-height:44px;padding:8px 14px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.chip.ok{background:#d9f2dc;border-color:var(--grass);color:#1b4d23}.chip.bad{animation:shake .3s}.chip[disabled]{opacity:.35}
+@keyframes shake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.help{font:800 15px Nunito;min-height:44px;padding:8px 14px;border-radius:999px;border:2px solid #7b5cd6;background:light-dark(#f1ecff,#2b2550);color:light-dark(#4b2fa8,#d9ccff);cursor:pointer}
+.chip.hint{border-color:var(--gold);box-shadow:0 0 0 4px rgba(246,185,40,.6);animation:pulse 1.2s infinite}
+.hintbox{margin:10px 0 0;padding:10px 14px;border-radius:12px;background:light-dark(#f1ecff,#2b2550);font-weight:700}
+.hintbox:empty{display:none}
+.order li.hint{border-color:var(--gold);box-shadow:0 0 0 3px rgba(246,185,40,.5)}
+</style>
+<section class="band night" id="versiculo">
+ <div class="wrap">
+  <h2>Versículo para memorizar</h2>
+  <div class="card" style="color:var(--ink)">
+   <p class="lbl">Números 13:30 · Toca las palabras en el orden correcto</p>
+   <p class="verse" id="vtext"></p>
+   <div class="chips" id="vchips"></div>
+   <div class="row"><button class="help" data-help="v">❓ ¿Cómo se juega?</button><button class="help" id="vhint">💡 Pista</button><button class="btn ghost" id="vreset">Empezar de nuevo</button><span id="vmsg" style="font-weight:800"></span></div><p class="hintbox" id="vhb"></p>
+  </div>
+ </div>
+</section>
+
+<style>
+.order{list-style:none;padding:0;margin:14px 0;display:grid;gap:8px}
+.order li{display:flex;gap:10px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:8px 10px}
+.order li b{flex:none;width:34px;height:34px;border-radius:50%;background:var(--gold);color:#2a1d00;display:grid;place-items:center}
+.order li span{flex:1}.order li button{flex:none;width:44px;height:44px;border-radius:12px;border:0;background:var(--line);color:var(--ink);font-size:18px;cursor:pointer}
+.order.done li{border-color:var(--grass)}
+</style>
+<section class="band" id="ordena">
+ <div class="wrap">
+  <h2>Ordena la historia</h2>
+  <p>Usa las flechas para poner los sucesos en el orden en que ocurrieron.</p>
+  <ol class="order" id="olist"></ol>
+  <div class="row"><button class="btn" id="ocheck">¡Revisar!</button><button class="help" data-help="o">❓ ¿Cómo se juega?</button><button class="help" id="ohint">💡 Pista</button><span id="omsg" style="font-weight:800"></span></div><p class="hintbox" id="ohb"></p>
+ </div>
+</section>
+
+<style>
+.qopts{display:grid;gap:8px;margin:12px 0}
+.qopt{text-align:left;font:700 17px Nunito;min-height:48px;padding:10px 14px;border-radius:14px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.qopt.ok{background:#d9f2dc;border-color:var(--grass);color:#1b4d23}.qopt.no{background:#fbe0dc;border-color:#d0533f;color:#7a2216}
+.bar{height:12px;border-radius:99px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:var(--gold);transition:width .4s}
+</style>
+<section class="band" id="preguntas" style="background:light-dark(#fdeccc,#18223f)">
+ <div class="wrap">
+  <h2>¿Cuánto recuerdas?</h2>
+  <div class="card" id="quiz"></div>
+ </div>
+</section>
+
+<style>
+.cw{display:grid;gap:12px;margin:14px 0}
+.cw label{display:grid;gap:4px;font-weight:700}
+.cells{display:flex;gap:4px;flex-wrap:wrap}
+.cells input{width:44px;height:48px;text-align:center;font:800 22px "Baloo 2";text-transform:uppercase;border:2px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+.cells.ok input{border-color:var(--grass);background:#d9f2dc;color:#1b4d23}
+.col{font:700 18px/1.6 Nunito;background:var(--card);border-radius:16px;padding:16px;border:2px dashed var(--line)}
+</style>
+<section class="band" id="acertijo">
+ <div class="wrap">
+  <h2>Acertijo: confía en Jesús</h2>
+  <p>Acomoda este versículo en la grilla, una letra en cada casilla. Empieza en la casilla <b style="color:#b8840d">amarilla</b> y termina en la <b style="color:#1d7fc4">azul</b>. Dentro de cada palabra las letras van en línea recta (hacia arriba, abajo, a los costados o en diagonal); solo puedes cambiar de dirección entre una palabra y otra. La primera letra de cada palabra va siempre al lado de la última de la anterior. Las casillas oscuras no se usan.</p>
+  <p class="col" style="margin:10px 0">“<span id="gv"></span>” (Romanos 10:11)</p>
+  <p class="lbl" id="gnext" style="margin:6px 0"></p>
+  <div class="gwrap"><div class="grid" id="grid"></div></div>
+  <div class="row" style="margin-top:12px"><button class="help" data-help="c">❓ ¿Cómo se juega?</button><button class="help" id="chint">💡 Pista</button><button class="btn ghost" id="greset">Empezar de nuevo</button><span id="amsg" style="font-weight:800"></span></div><p class="hintbox" id="chb"></p>
+ </div>
+<style>.gwrap{max-width:520px}.grid{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:2px;background:#1d5c3f;padding:3px;border-radius:10px}.gc{aspect-ratio:1;border:0;padding:0;background:#c8e8bd;color:#262e8a;font:800 clamp(12px,3.2vw,20px) "Baloo 2",sans-serif;display:grid;place-items:center;border-radius:3px;cursor:pointer}.gc.dk{background:#1d5c3f;cursor:default}.gc.st{background:#f6d02a}.gc.en{background:#4ab0f0}.gc.on{background:#fff7d6}.gc.st.on{background:#f6d02a}.gc.en.on{background:#4ab0f0}.gc.hint{box-shadow:inset 0 0 0 3px #f6b928;animation:pulse 1.2s infinite}.gc.bad{animation:shake .3s}#gv b{color:var(--earth)}</style>
+</section>
+
+<style>
+.days{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr));gap:12px;margin-top:14px}
+.day{background:var(--card);border-radius:18px;padding:14px 16px;border:3px solid var(--line);display:flex;flex-direction:column;gap:6px}
+.day h3{margin:0;color:var(--earth)}.day p{margin:0;font-size:16px}
+.day.done{border-color:var(--grass);background:light-dark(#eef9ef,#1d3527)}
+.day button{align-self:flex-start;margin-top:auto}
+</style>
+<section class="band night" id="mision">
+ <div class="wrap">
+  <h2>Misión de la semana</h2>
+  <p>Cada día que completes, Copito recibe estrellas. ¡Llega a 30 ⭐ para que brille como la estrella de Belén!</p>
+  <div class="days" id="days" style="color:var(--ink)"></div>
+ </div>
+</section>
+
+<style>
+.share{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:start}
+@media(max-width:700px){.share{grid-template-columns:minmax(0,1fr)}}
+.share textarea,.share input{width:100%;font:16px Nunito;padding:12px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink)}
+.post{background:linear-gradient(160deg,#1e3268,#14234a);color:#fff7e6;border-radius:22px;padding:24px;min-height:220px;position:relative;overflow:hidden}
+.post .big{font:800 26px/1.15 "Baloo 2";color:var(--gold)}.post .s{position:absolute;right:16px;top:10px;font-size:40px}
+footer{font-size:14px;color:var(--soft);text-align:center;padding:28px 16px 120px}
+</style>
+<section class="band" id="comparte">
+ <div class="wrap">
+  <h2>Sé valiente como Caleb</h2>
+  <p>Caleb y Josué animaron a todo el pueblo a confiar en Dios. Escribe una tarjeta para animar a alguien que necesite valor esta semana.</p>
+  <div class="share">
+   <div style="display:grid;gap:10px">
+    <label class="lbl" for="sto">Para:</label><input id="sto" placeholder="Nombre de tu amigo o familiar">
+    <label class="lbl" for="smsg">Tu mensaje:</label><textarea id="smsg" rows="4">No tengas miedo: Dios es más grande que cualquier gigante. ¡Con él podemos hacerlo!</textarea>
+    <label class="lbl" for="sfrom">De:</label><input id="sfrom" placeholder="Tu nombre">
+    <div class="row"><button class="btn" id="scopy">Copiar mensaje</button><span id="smsgok" style="font-weight:800"></span></div>
+   </div>
+   <div class="post" aria-live="polite"><span class="s">🍇</span><div class="big" id="pto">¡Hola!</div><p id="pmsg"></p><p style="font-style:italic">“Subamos a conquistar esa tierra. Estoy seguro de que podremos hacerlo.” Números 13:30</p><p id="pfrom" style="font-weight:800"></p></div>
+  </div>
+ </div>
+</section>
+<style>
+.sum{position:relative;overflow:hidden;text-align:center}
+.sum .stars{opacity:.9}
+.bigstar{width:90px;height:90px;margin:0 auto 6px;filter:drop-shadow(0 0 18px rgba(246,185,40,.8));animation:glow 3s ease-in-out infinite}
+@keyframes glow{50%{transform:scale(1.08)}}
+.sum h2{color:#fff}.sum .lead{max-width:640px;margin:0 auto 26px;color:#e8e4f5;font-size:18px}
+.learn{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;text-align:left;position:relative}
+.lc{flex:1 1 280px;max-width:420px;background:rgba(255,255,255,.08);border:1px solid rgba(246,185,40,.35);border-radius:20px;padding:18px}
+.lc .n{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--gold);color:#2a1d00;font:800 22px "Baloo 2";margin-bottom:8px}
+.lc h3{color:#ffe6a3;margin:0 0 4px}.lc p{margin:0;color:#f3efe4;font-size:16px}
+.heart{margin:28px auto 0;max-width:680px;background:#fff7e6;color:#1f2340;border-radius:24px;padding:24px;position:relative}
+.heart .k{font:800 clamp(22px,3.4vw,30px)/1.2 "Baloo 2";color:var(--earth);margin:0 0 10px}
+.pray{font-style:italic;font-size:18px;line-height:1.7;margin:10px 0 16px}
+</style>
+<section class="band night sum" id="resumen">
+ <div class="stars"></div>
+ <div class="wrap" style="position:relative">
+  <svg class="bigstar" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4l12 30 32 3-24 21 7 32-27-17-27 17 7-32L6 37l32-3z" fill="#f6b928"/><path d="M50 4l12 30 32 3-24 21 7 32-27-17z" fill="#ffd45e"/></svg>
+  <h2>Lo que aprendimos hoy</h2>
+  <p class="lead">Doce espías vieron la misma tierra, los mismos frutos y los mismos gigantes. Diez vieron problemas; dos vieron a Dios. Esto es lo que guardamos en el corazón:</p>
+  <div class="learn">
+   <div class="lc"><span class="n">1</span><h3>Dios nos llama a servir</h3><p>Dios eligió a doce hombres comunes para una misión importante. Hoy también quiere usarte a ti.</p></div>
+   <div class="lc"><span class="n">2</span><h3>Dios cumple lo que promete</h3><p>Les había prometido una tierra buena, y era verdad: había frutos enormes, agua y campos hermosos.</p></div>
+   <div class="lc"><span class="n">3</span><h3>Dios es más grande que los gigantes</h3><p>Los problemas pueden parecer enormes, pero Dios es todavía más grande y poderoso.</p></div>
+   <div class="lc"><span class="n">4</span><h3>El valor viene de confiar</h3><p>Caleb no era el más fuerte, pero confiaba en Dios. Por eso pudo decir: “¡Podemos hacerlo!”.</p></div>
+   <div class="lc"><span class="n">5</span><h3>Animamos a los demás</h3><p>Caleb y Josué no se quedaron callados: animaron a todo el pueblo. Tú también puedes dar ánimo a otros.</p></div>
+  </div>
+  <div class="heart">
+   <p class="k">“Subamos a conquistar esa tierra. Estoy seguro de que podremos hacerlo.” <small style="font-size:16px">Números 13:30</small></p>
+   <p class="lbl">Oremos juntos</p>
+   <p class="pray">Querido Dios: gracias por llamarme a servirte. Cuando sienta miedo, ayúdame a recordar que tú eres más grande que cualquier gigante. Dame el valor de Caleb y de Josué para seguirte y animar a los demás. Amén.</p>
+   <button class="btn" id="fin">🙏 ¡Amén! Terminé la lección</button>
+  </div>
+ </div>
+</section>
+<footer>Ilustraciones: Guía de Estudio de la Biblia de la Escuela Sabática de Menores, Año D, 1.er trimestre, lección 1 (Justinen Creative Group). Textos bíblicos: Nueva Versión Internacional (NVI), como en el folleto. Las estrellas de Copito se guardan solo en este dispositivo.<br>Desarrollo: Rickelisoft · Lambaré, Paraguay · rickelisoft@gmail.com</footer>
+
+<style>
+.pet{position:fixed;right:max(12px,env(safe-area-inset-right));bottom:12px;z-index:20;display:flex;flex-direction:column;align-items:flex-end;gap:6px;pointer-events:none}
+.pet>*{pointer-events:auto}
+.bubble{max-width:270px;background:#fff;color:#1f2340;border-radius:18px 18px 4px 18px;padding:10px 14px;font-weight:700;font-size:15px;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.bubble[hidden]{display:none}
+.petrow{display:flex;align-items:flex-end;gap:8px}
+.acts{display:flex;flex-direction:column;gap:6px;transition:opacity .25s,transform .25s,visibility .25s;opacity:0;visibility:hidden;transform:translateX(16px) scale(.9);pointer-events:none}
+.pet.open .acts{opacity:1;visibility:visible;transform:none;pointer-events:auto}
+.pet:not(.open) .acts{position:absolute}
+.lamb::after{content:"";position:absolute;right:-2px;bottom:4px;width:18px;height:18px;border-radius:50%;background:var(--gold);border:2px solid #fff;box-shadow:0 0 0 0 rgba(246,185,40,.7);animation:pulse 2s infinite}
+.pet.open .lamb::after,.pet.seen .lamb::after{display:none}
+.act{font:800 14px Nunito;min-height:44px;padding:6px 12px;border-radius:999px;border:0;cursor:pointer;color:#fff;box-shadow:0 3px 10px rgba(0,0,0,.25)}
+.a1{background:#7b5cd6}.a2{background:var(--earth)}.a3{background:var(--grass)}
+.lamb{width:96px;height:96px;border:0;background:none;padding:0;cursor:pointer;position:relative}
+.lamb svg{width:100%;height:100%;overflow:visible}
+.lamb.hop svg{animation:hop .6s 2}@keyframes hop{50%{transform:translateY(-14px)}}
+.score{position:absolute;left:-6px;top:-6px;background:var(--gold);color:#2a1d00;font:800 13px Nunito;padding:2px 8px;border-radius:99px}
+.lamb .closed{display:none}.lamb.pray .closed{display:inline}.lamb.pray .open{display:none}
+.lamb .halo{opacity:0;transition:opacity .5s}.lamb.shine .halo{opacity:1}
+.modal{position:fixed;inset:0;z-index:30;background:rgba(10,15,35,.6);display:grid;place-items:center;padding:16px}
+.modal[hidden]{display:none}
+.mbox{background:var(--card);color:var(--ink);border-radius:24px;padding:22px;width:min(520px,100%);max-height:88vh;overflow:auto}
+.ring{font:800 44px "Baloo 2";color:var(--earth);text-align:center}
+.flip{display:grid;gap:8px}.fc{border:2px solid var(--line);border-radius:14px;padding:12px;cursor:pointer;background:var(--bg);text-align:left;font:700 16px Nunito;color:var(--ink);min-height:48px}
+@media(max-width:600px){.lamb{width:76px;height:76px}.act{font-size:13px;padding:6px 10px}.bubble{max-width:210px}}
+</style>
+<div class="pet" aria-live="polite">
+ <div class="bubble" id="bub">¡Hola! Soy <b>Copito</b> 🐑. <b>Tócame</b> y elige: orar, leer la Biblia o conocer más de Dios. ¡Así ganamos estrellas!</div>
+ <div class="petrow">
+  <div class="acts" id="acts">
+   <button class="act a1" data-m="orar">🙏 Orar</button>
+   <button class="act a2" data-m="leer">📖 Leer</button>
+   <button class="act a3" data-m="conocer">✨ Conocer a Dios</button>
+  </div>
+  <button class="lamb" id="lamb" aria-expanded="false" aria-controls="acts" aria-label="Copito, el corderito. Toca para ver Orar, Leer y Conocer a Dios">
+   <span class="score" id="score">0 ⭐</span>
+   <svg viewBox="0 0 100 100" aria-hidden="true">
+    <circle class="halo" cx="50" cy="44" r="46" fill="#f6b928" opacity=".35"/>
+    <ellipse cx="50" cy="90" rx="30" ry="5" fill="#000" opacity=".15"/>
+    <rect x="30" y="70" width="8" height="18" rx="4" fill="#4a3b36"/><rect x="62" y="70" width="8" height="18" rx="4" fill="#4a3b36"/>
+    <g fill="#fff" stroke="#e6dccb" stroke-width="2">
+     <circle cx="30" cy="62" r="14"/><circle cx="50" cy="66" r="16"/><circle cx="70" cy="62" r="14"/><circle cx="40" cy="52" r="13"/><circle cx="60" cy="52" r="13"/>
+     <circle cx="38" cy="26" r="9"/><circle cx="50" cy="22" r="10"/><circle cx="62" cy="26" r="9"/>
+    </g>
+    <ellipse cx="28" cy="38" rx="9" ry="5" fill="#f3c7b6" transform="rotate(-25 28 38)"/><ellipse cx="72" cy="38" rx="9" ry="5" fill="#f3c7b6" transform="rotate(25 72 38)"/>
+    <ellipse cx="50" cy="42" rx="17" ry="16" fill="#fbe6da"/>
+    <g class="open"><circle cx="43" cy="40" r="3.4" fill="#1f2340"/><circle cx="57" cy="40" r="3.4" fill="#1f2340"/><circle cx="44" cy="39" r="1.1" fill="#fff"/><circle cx="58" cy="39" r="1.1" fill="#fff"/></g>
+    <g class="closed" stroke="#1f2340" stroke-width="2.2" fill="none" stroke-linecap="round"><path d="M39 41q4 3 8 0"/><path d="M53 41q4 3 8 0"/></g>
+    <circle cx="38" cy="47" r="3" fill="#f5a6a6" opacity=".7"/><circle cx="62" cy="47" r="3" fill="#f5a6a6" opacity=".7"/>
+    <path d="M45 50q5 5 10 0" stroke="#1f2340" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M50 4l2.4 5 5.4.8-3.9 3.8.9 5.4-4.8-2.6-4.8 2.6.9-5.4-3.9-3.8 5.4-.8z" fill="#f6b928" class="halo"/>
+   </svg>
+  </button>
+ </div>
+</div>
+<div class="modal" id="modal" hidden><div class="mbox" role="dialog" aria-modal="true" aria-labelledby="mt"><h3 id="mt"></h3><div id="mb"></div><div class="row" style="justify-content:flex-end;margin-top:14px"><button class="btn ghost" id="mclose">Cerrar</button></div></div></div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let stars=store.get('ld1-stars',0);
+const lamb=$('#lamb'),bub=$('#bub');
+let bt;
+function say(t,ms=6000){bub.innerHTML=t;lk(bub);bub.hidden=false;clearTimeout(bt);if(ms)bt=setTimeout(()=>bub.hidden=true,ms)}
+function hop(){lamb.classList.remove('hop');void lamb.offsetWidth;lamb.classList.add('hop')}
+function paint(){$('#score').textContent=stars+' ⭐';lamb.classList.toggle('shine',stars>=30)}
+function add(n,t){stars+=n;store.set('ld1-stars',stars);paint();hop();say((t||'¡Bien hecho!')+` <b>+${n} ⭐</b>`+(stars>=30?'<br>¡Ya brillo como la estrella de Belén! ✨':''))}
+paint();
+const cheers=["¡Me encanta estar contigo! 🐑", "¿Sabías que los espías exploraron Canaán durante cuarenta días?", "Caleb y Josué confiaron en Dios aunque los demás tenían miedo.", "¿Ya hablaste hoy con Dios? Él te da valor.", "Toca 📖 y leamos juntos la Biblia."];
+let ci=0;const pet=document.querySelector('.pet');
+function menu(on){pet.classList.toggle('open',on);lamb.setAttribute('aria-expanded',on);if(on){pet.classList.add('seen');store.set('ld1-seen',true)}}
+if(store.get('ld1-seen',false))pet.classList.add('seen');
+lamb.onclick=()=>{hop();const on=!pet.classList.contains('open');menu(on);if(on)say(cheers[ci++%cheers.length]);else bub.hidden=true};
+
+/* Biblia interactiva */
+const BIB={"Números 13": {"1": "El Señor dijo a Moisés:", "2": "«Envía a algunos de tus hombres a explorar la tierra de Canaán que estoy por entregar a los israelitas. De cada tribu enviarás a un líder que la represente».", "3": "De acuerdo con la orden del Señor, Moisés los envió desde el desierto de Parán. Todos ellos eran jefes en Israel.", "4": "Estos son sus nombres: Samúa, hijo de Zacur, de la tribu de Rubén;", "5": "Safat, hijo de Horí, de la tribu de Simeón;", "6": "Caleb, hijo de Jefone, de la tribu de Judá;", "7": "Igal, hijo de José, de la tribu de Isacar;", "8": "Oseas, hijo de Nun, de la tribu de Efraín;", "9": "Palti, hijo de Rafú, de la tribu de Benjamín;", "10": "Gadiel, hijo de Sodi, de la tribu de Zabulón;", "11": "Gadí, hijo de Susi, de la tribu de Manasés (una de las tribus de José);", "12": "Amiel, hijo de Guemalí, de la tribu de Dan;", "13": "Setur, hijo de Micael, de la tribu de Aser;", "14": "Najbí, hijo de Vapsi, de la tribu de Neftalí;", "15": "Geuel, hijo de Maquí, de la tribu de Gad.", "16": "Estos son los nombres de los líderes que Moisés envió a explorar la tierra. A Oseas, hijo de Nun, Moisés le cambió el nombre y le puso Josué.", "17": "Cuando Moisés los envió a explorar la tierra de Canaán, les dijo: «Suban por el Néguev, hasta llegar a la montaña.", "18": "Exploren el país y fíjense cómo son sus habitantes, si son fuertes o débiles, muchos o pocos.", "19": "Averigüen si la tierra en que viven es buena o mala y si sus ciudades son abiertas o amuralladas.", "20": "Examinen el terreno y vean si es fértil o estéril y si tiene árboles o no. ¡Adelante! Traigan algunos frutos del país». Esa era la temporada en que maduran las primeras uvas.", "21": "Los doce hombres se fueron y exploraron la tierra, desde el desierto de Zin hasta Rejob, cerca de Lebó Jamat.", "22": "Subieron por el Néguev y llegaron a Hebrón, donde vivían Ajimán, Sesay y Talmay, descendientes de Anac. (Hebrón había sido fundada siete años antes que la ciudad egipcia de Zoán).", "23": "Cuando llegaron al valle del arroyo Escol, cortaron una rama que tenía un solo racimo de uvas y entre dos lo llevaron colgado de una vara. También cortaron granadas e higos.", "24": "Por el racimo que estos israelitas cortaron, a ese lugar se le llamó valle de Escol.", "25": "Al cabo de cuarenta días los doce hombres regresaron de explorar aquella tierra.", "26": "Volvieron a Cades, en el desierto de Parán, que era donde estaban Moisés, Aarón y toda la comunidad israelita; presentaron a todos ellos un informe y les mostraron los frutos de esa tierra.", "27": "Este fue el informe: —Fuimos al país al que nos enviaste, ¡y por cierto que allí abundan la leche y la miel! Aquí pueden ver sus frutos.", "28": "Pero el pueblo que allí habita es poderoso, sus ciudades son enormes y están fortificadas. Hasta vimos anaquitas allí.", "29": "Los amalecitas habitan el Néguev; los hititas, jebuseos y amorreos viven en la montaña, y los cananeos ocupan la zona costera y la ribera del río Jordán.", "30": "Caleb hizo callar al pueblo ante Moisés y dijo: —Subamos a conquistar esa tierra. Estoy seguro de que podremos hacerlo.", "31": "Pero los que habían ido con él respondieron: —No podremos combatir contra esa gente. ¡Son más fuertes que nosotros!", "32": "Y comenzaron a esparcir entre los israelitas falsos rumores acerca de la tierra que habían explorado. Decían: —La tierra que hemos explorado se traga a sus habitantes, y los hombres que allí vimos son enormes.", "33": "¡Hasta vimos a los gigantes anaquitas! Comparados con ellos, parecíamos langostas y así nos veían ellos a nosotros."}};
+const BIBV='Nueva Versión Internacional (NVI)';
+const MEMREF='Números 13:30';
+const BOOKS=Object.keys(BIB).map(k=>k.replace(/ \d+$/,'')).filter((v,i,a)=>a.indexOf(v)===i);
+const RX=new RegExp('(?:('+BOOKS.join('|')+')\\s+)?(\\d+):(\\d+)(?:-(\\d+))?','g');
+function verses(book,c,a,b){const ch=BIB[book+' '+c];if(!ch)return null;const out=[];for(let v=a;v<=(b||a);v++){if(!ch[v])return null;out.push([v,ch[v]])}return out}
+let refsRead=store.get('ld1-refs',[]);
+function lk(root){if(!root)return;const tw=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('.ref,button:not(.fc),textarea,input,script,style')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});const ns=[];while(tw.nextNode())ns.push(tw.currentNode);
+ for(const n of ns){const s=n.nodeValue;let m,last=0,lastBook=null,lastEnd=-99,frag=null;RX.lastIndex=0;
+  while((m=RX.exec(s))){let book=m[1];if(!book){if(lastBook&&m.index-lastEnd<=4&&/^(\s*(,|y)\s*)$/.test(s.slice(lastEnd,m.index)))book=lastBook;else continue}
+   const ref=`${book} ${m[2]}:${m[3]}${m[4]?'-'+m[4]:''}`;lastBook=book;lastEnd=m.index+m[0].length;
+   if(ref===MEMREF||!verses(book,+m[2],+m[3],m[4]?+m[4]:0))continue;
+   frag=frag||document.createDocumentFragment();frag.append(s.slice(last,m.index));const sp=document.createElement('span');sp.className='ref';sp.tabIndex=0;sp.setAttribute('role','button');sp.dataset.ref=ref;sp.textContent=m[0];frag.append(sp);last=lastEnd}
+  if(frag){frag.append(s.slice(last));n.replaceWith(frag)}}}
+function hasRef(ref){const m=ref.match(/^(.+) (\d+):(\d+)(?:-(\d+))?$/);return !!(m&&verses(m[1],+m[2],+m[3],m[4]?+m[4]:0))}
+function openRef(ref){const m=ref.match(/^(.+) (\d+):(\d+)(?:-(\d+))?$/);const vs=verses(m[1],+m[2],+m[3],m[4]?+m[4]:0);if(!vs)return;
+ open('📖 '+ref,`<p class="lbl">${BIBV}</p><div class="bv">${vs.map(([v,t])=>`<sup>${v}</sup>${t}`).join(' ')}</div><button class="btn" id="rdref" style="width:100%;margin-top:14px">${refsRead.includes(ref)?'✓ Ya lo leíste':'¡Lo leí!'}</button>`);
+ $('#rdref').onclick=()=>{const nw=!refsRead.includes(ref);if(nw){refsRead.push(ref);store.set('ld1-refs',refsRead)}close();if(nw)add(1,`¡Leíste ${ref} en la Biblia!`);else say('¡Qué bueno leerlo otra vez! 📖')}}
+document.addEventListener('click',e=>{const r=e.target.closest('[data-ref]');if(r){e.preventDefault();openRef(r.dataset.ref)}});
+document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.classList&&e.target.classList.contains('ref')){e.preventDefault();openRef(e.target.dataset.ref)}});
+
+/* Historia */
+const SC=[
+ {img:'img/escena-1-escogidos.jpg',t:'1. Doce hombres escogidos',b:'Números 13:1-20',alt:'Moisés habla con doce hombres de las tribus de Israel',
+  p:['Moisés miró a los doce hombres que tenía delante, uno de cada tribu de Israel, y los observó con atención. Poco a poco, su cara seria se llenó de una sonrisa. “Ha llegado el momento”, les dijo con los ojos brillantes. “Y ustedes doce serán los primeros”.','Caleb respiró hondo. ¡No podía creer que lo hubieran escogido! Sería uno de los primeros israelitas en pisar la maravillosa tierra prometida. “Gracias, Señor, por este gran privilegio”, oró en silencio.','Los doce escucharon con atención las instrucciones de Moisés: “Vayan al norte, a la tierra de Canaán, y suban a la parte montañosa. Fíjense cómo es la tierra y cuánta gente vive allí. Averigüen si viven en aldeas o en ciudades con murallas, si la tierra es buena para cultivar y si hay bosques”. Y agregó: “No se olviden de traer algunos de los frutos que encuentren”.'],
+  q:'Caleb sintió que ser elegido para servir a Dios era un privilegio, aunque la misión tenía riesgos. ¿Cómo te sentirías tú si Dios te pidiera algo así?',
+  h:[[15,20,'Doce hombres, uno de cada tribu de Israel, fueron escogidos para la misión.'],[55,40,'Caleb no podía creer que lo hubieran elegido. ¡Le dio gracias a Dios!'],[80,25,'Moisés: “Ha llegado el momento. Y ustedes doce serán los primeros”.'],[40,70,'La misión: ver la tierra, la gente, las ciudades… ¡y traer frutos!']]},
+ {img:'img/escena-2-uvas.jpg',t:'2. Una tierra rica y hermosa',b:'Números 13:21-27',alt:'Dos espías cargan un enorme racimo de uvas en un palo, junto a otros espías',
+  p:['Los doce prometieron salir a la mañana siguiente, antes de que saliera el sol, y corrieron a sus tiendas a despedirse y descansar. Pero casi no pudieron dormir: amigos, vecinos y familiares tenían muchísima curiosidad. “¿Cómo creen que es esa tierra? ¿Qué van a encontrar allí?”, les preguntaban.','Al otro día, cuando las estrellas todavía brillaban, los espías dejaron el campamento y caminaron hacia el norte en la oscuridad. Tenían un largo viaje por delante.','Descubrieron que Canaán era una tierra rica y hermosa. “¡Miren esos campos de pastoreo!”, exclamó Caleb. “Nuestros animales y rebaños engordarán aquí”. Había agua en abundancia y muchos bosques para cortar madera. La tierra era extensa, las ciudades enormes… y la gente también: ¡en la ciudad de Hebrón había gigantes!','Después de cuarenta días, los espías regresaron a contarle a Moisés lo que habían encontrado. Como él les había pedido frutos, trajeron un racimo de uvas tan pesado que dos hombres tuvieron que cargarlo colgado de un palo. También trajeron granadas jugosas e higos dulces. Todo el pueblo se juntó para escuchar el informe. “¡Es una tierra rica y fértil!”, dijo Samúa. “¡Miren estas frutas!”.'],
+  q:'Todos vieron la misma tierra hermosa. ¿Por qué crees que algunos se fijaron más en los frutos y otros en los gigantes?',
+  h:[[25,20,'Salieron antes del amanecer, cuando las estrellas todavía brillaban.'],[20,70,'Canaán tenía agua en abundancia, campos para los rebaños y bosques.'],[60,42,'¡El racimo era tan pesado que lo cargaban dos hombres en un palo!'],[35,55,'También trajeron granadas jugosas e higos dulces.']]},
+ {img:'img/escena-3-valor.jpg',t:'3. ¡Podemos hacerlo!',b:'Números 13:28-33',alt:'Caleb, con una espada, anima al pueblo mientras otros murmuran',
+  p:['“La gente de Canaán es increíblemente fuerte y poderosa”, confesó Nahbi. “Viven en ciudades grandes y amuralladas, y están listos para defenderse. Y algunos de los que viven allí ¡son gigantes!”.','Todo el campamento escuchaba con atención. Los frutos los habían dejado maravillados, pero las noticias sobre las murallas, la gente poderosa y los gigantes los llenaron de miedo. Empezaron a murmurar y a quejarse: “¿Por qué nos trajo Moisés hasta aquí para morir?”.','Caleb escuchó las quejas, dio un paso al frente y dijo: “¡Un momento! Podemos hacerlo: podemos avanzar y tomar esa tierra. ¡Vamos ahora mismo! ¡Somos suficientemente fuertes para conquistarla!”.','Josué se adelantó y se puso al lado de Caleb para apoyarlo. “¡Es una tierra hermosa!”, exclamó. “Fluye leche y miel, y allí vamos a prosperar. ¡El Señor nos guiará y nos la dará! ¡No tengamos miedo!”.'],
+  q:'Caleb y Josué eran solo dos contra muchos. ¿Qué te ayuda a ti a ser valiente cuando los demás tienen miedo o se quejan?',
+  h:[[20,30,'El pueblo murmuraba: “¿Por qué nos trajo Moisés aquí para morir?”.'],[45,20,'Nahbi: “Viven en ciudades amuralladas… ¡y hay gigantes!”.'],[55,32,'Caleb: “¡Un momento! ¡Podemos hacerlo!”.'],[72,15,'Josué: “¡El Señor nos guiará y nos la dará! ¡No tengamos miedo!”.']]}
+];
+$('#scenes').innerHTML=SC.map((s,i)=>`<article class="scene" id="sc${i}"><div class="pic"><img src="${s.img}" alt="${s.alt}" loading="lazy">${s.h.map((h,j)=>`<button class="hs" style="left:${h[0]}%;top:${h[1]}%" data-s="${i}" data-h="${j}" aria-label="Detalle ${j+1}">✦</button>`).join('')}</div><div class="tip" id="tip${i}">Toca un ✦ para descubrir algo.</div><div class="story"><h3>${s.t}</h3>${s.b&&hasRef(s.b)?`<button class="btn ghost sref" data-ref="${s.b}">📖 Leer en la Biblia: ${s.b}</button>`:''}${s.p.map(x=>`<p>${x}</p>`).join('')}<p class="think">💭 ${s.q}</p></div></article>`).join('');
+$('#dots').innerHTML=SC.map(()=>'<span></span>').join('');
+const scn=$('#scenes');let cur=0,found=new Set();
+function go(i){cur=Math.max(0,Math.min(SC.length-1,i));scn.scrollTo({left:scn.clientWidth*cur,behavior:'smooth'});dots()}
+function dots(){document.querySelectorAll('#dots span').forEach((d,j)=>d.classList.toggle('on',j===cur))}
+scn.addEventListener('scroll',()=>{const i=Math.round(scn.scrollLeft/scn.clientWidth);if(i!==cur){cur=i;dots()}});
+$('#htog').onclick=e=>{const on=scn.classList.toggle('hideh');e.target.textContent=on?'Mostrar círculos':'Ocultar círculos'};
+$('#prev').onclick=()=>go(cur-1);$('#next').onclick=()=>go(cur+1);dots();
+document.addEventListener('keydown',e=>{if(e.target.closest('input,textarea'))return;if(!$('#modal').hidden)return;const r=$('#historia').getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0){if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1)}});
+scn.addEventListener('click',e=>{const b=e.target.closest('.hs');if(!b)return;const s=+b.dataset.s,h=+b.dataset.h;b.classList.add('seen');$('#tip'+s).textContent=SC[s].h[h][2];found.add(s+'-'+h);
+ const total=SC.reduce((a,x)=>a+x.h.length,0);if(found.size===total&&!store.get('ld1-hs',false)){store.set('ld1-hs',true);add(3,'¡Encontraste todos los detalles de la historia!')}});
+
+/* Versículo */
+const V=["Caleb", "hizo", "callar", "al", "pueblo", "ante", "Moisés,", "y", "dijo:", "“Subamos", "a", "conquistar", "esa", "tierra.", "Estoy", "seguro", "de", "que", "podremos", "hacerlo”."];
+let vi=0;
+function vstart(){vi=0;const sh=V.map((w,i)=>[w,i]).sort(()=>Math.random()-.5);$('#vchips').innerHTML=sh.map(([w,i])=>`<button class="chip" data-w="${w}">${w}</button>`).join('');vdraw();$('#vmsg').textContent=''}
+function vdraw(){$('#vtext').innerHTML=V.map((w,i)=>i<vi?w:'<span class="blank">&nbsp;</span>').join(' ')+' <small>(Números 13:30)</small>'}
+$('#vchips').onclick=e=>{const c=e.target.closest('.chip');if(!c||c.disabled)return;if(c.dataset.w===V[vi]){c.disabled=true;vi++;vdraw();if(vi===V.length){$('#vmsg').textContent='¡Lo lograste! Ahora dilo de memoria 🎉';if(!store.get('ld1-v',false)){store.set('ld1-v',true);add(5,'¡Armaste Números 13:30!')}}}else{c.classList.remove('bad');void c.offsetWidth;c.classList.add('bad')}};
+$('#vreset').onclick=vstart;vstart();
+
+/* Ordenar */
+const EV=['Moisés elige a doce hombres, uno de cada tribu.','Moisés les explica qué deben observar y les pide traer frutos.','Los espías parten antes del amanecer, rumbo al norte.','Exploran Canaán durante cuarenta días.','Descubren ciudades amuralladas y gigantes en Hebrón.','Regresan con un racimo de uvas cargado entre dos hombres.','El pueblo escucha el informe y comienza a murmurar.','Caleb y Josué animan al pueblo a confiar en Dios.'];
+let ord=EV.map((_,i)=>i).sort(()=>Math.random()-.5);
+function odraw(){$('#olist').classList.remove('done');$('#olist').innerHTML=ord.map((k,i)=>`<li><b>${i+1}</b><span>${EV[k]}</span><button data-u="${i}" aria-label="Subir">▲</button><button data-d="${i}" aria-label="Bajar">▼</button></li>`).join('')}
+$('#olist').onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+(b.dataset.u??b.dataset.d),j=b.dataset.u!==undefined?i-1:i+1;if(j<0||j>=ord.length)return;[ord[i],ord[j]]=[ord[j],ord[i]];odraw();$('#omsg').textContent='';$('#ohb').textContent=''};
+$('#ocheck').onclick=()=>{const ok=ord.every((k,i)=>k===i);$('#omsg').textContent=ok?'¡Perfecto! Así ocurrió 🌟':'Casi... revisa otra vez.';if(ok){$('#olist').classList.add('done');if(!store.get('ld1-o',false)){store.set('ld1-o',true);add(3,'¡Ordenaste toda la historia!')}}};
+odraw();
+
+/* Preguntas */
+const Q=[
+ ['¿Cuántos espías envió Moisés a Canaán?',['Dos','Siete','Doce, uno de cada tribu','Cuarenta'],2],
+ ['¿Cuánto tiempo estuvieron explorando la tierra?',['Cuarenta días','Siete días','Un año','Tres semanas'],0],
+ ['¿Por qué dos hombres cargaban el racimo de uvas?',['Porque era un regalo para Moisés','Porque era tan pesado que lo llevaban colgado de un palo','Porque estaban cansados','Porque era de oro'],1],
+ ['¿En qué ciudad vieron gigantes?',['Jericó','Hebrón','Egipto','Jerusalén'],1],
+ ['¿Quiénes animaron al pueblo a confiar en Dios?',['Nahbi y Samúa','Moisés y Aarón','Caleb y Josué','Todos los espías'],2]];
+let qi=0,qs=0,qh=0;
+const QH=["Escena 1: Moisés eligió uno de cada una de las tribus de Israel… ¿cuántas eran?", "Escena 2: el mismo número de días que llovió en el diluvio.", "Escena 2: ¡pesaba muchísimo!", "Escena 2: estaba en la parte montañosa de Canaán; empieza con H.", "Escena 3: uno dijo “¡Un momento!” y el otro se puso a su lado."];
+function qdraw(){const box=$('#quiz');if(qi>=Q.length){box.innerHTML=`<h3>¡Terminaste! Acertaste ${qs} de ${Q.length}</h3><p>${qs===Q.length?'¡Eres un espía valiente como Caleb! 🐑':'Vuelve a leer la historia y prueba otra vez.'}</p><button class="btn" id="qagain">Jugar otra vez</button>`;$('#qagain').onclick=()=>{qi=0;qs=0;qdraw()};if(qs===Q.length&&!store.get('ld1-q',false)){store.set('ld1-q',true);add(5,'¡Todas las respuestas correctas!')}return}
+ const [p,o]=Q[qi];box.innerHTML=`<div class="bar"><i style="width:${qi/Q.length*100}%"></i></div><p class="lbl" style="margin-top:12px">Pregunta ${qi+1} de ${Q.length}</p><h3>${p}</h3><div class="qopts">${o.map((x,i)=>`<button class="qopt" data-i="${i}">${x}</button>`).join('')}</div><div class="row"><button class="help" data-help="q">❓ ¿Cómo se juega?</button><button class="help" id="qhint">💡 Pista</button></div><p class="hintbox" id="qhb"></p>`;qh=0}
+$('#quiz').addEventListener('click',e=>{if(e.target.id!=='qhint')return;qh++;if(qh===1){$('#qhb').textContent='💡 '+QH[qi];say('Te doy una pista: '+QH[qi])}else{const w=[...document.querySelectorAll('.qopt')].filter(x=>!x.disabled&&+x.dataset.i!==Q[qi][2]);if(w.length>1){const x=w[Math.floor(Math.random()*w.length)];x.disabled=true;x.style.opacity=.35;$('#qhb').textContent='💡 Quité una respuesta incorrecta. ¡Ahora es más fácil!';say('Quité una respuesta que no es. ¡Tú puedes!')}else{$('#qhb').textContent='💡 Ya quedan solo dos opciones. ¡Piensa en la historia!'}}});
+$('#quiz').onclick=e=>{const b=e.target.closest('.qopt');if(!b||b.disabled)return;const ok=+b.dataset.i===Q[qi][2];document.querySelectorAll('.qopt').forEach(x=>{x.disabled=true;if(+x.dataset.i===Q[qi][2])x.classList.add('ok')});if(!ok)b.classList.add('no');else qs++;setTimeout(()=>{qi++;qdraw()},1100)};
+qdraw();
+
+/* Acertijo */
+const GD=['........#....','.............','.............','..#.....##...','..#...#.#....','###...#.#....','..#..#...#.##','..##........#','.....#....###','###..#.##....','...#.......#.','..##.###..##.','.....#.#...#.','.#.###.##...#','............#'];
+const GW=[['TODO',[[0,0],[1,1],[2,2],[3,3]]],['AQUEL',[[4,3],[4,4],[4,5],[4,6],[4,7]]],['QUE',[[4,8],[5,7],[6,6]]],['CONFÍE',[[7,6],[7,5],[7,4],[7,3],[7,2],[7,1]]],['EN',[[8,1],[9,1]]],['ÉL',[[10,1],[10,2]]],['NO',[[10,3],[9,4]]],['SERÁ',[[9,5],[8,6],[7,7],[6,8]]],['JAMÁS',[[6,9],[5,10],[4,11],[3,12],[2,13]]],['DEFRAUDADO',[[2,14],[3,14],[4,14],[5,14],[6,14],[7,14],[8,14],[9,14],[10,14],[11,14]]]];
+const GP=[];GW.forEach(([w,cs],wi)=>[...w].forEach((ch,k)=>GP.push({ch,c:cs[k][0],r:cs[k][1],wi})));
+let gi=0;
+function gstart(){gi=1;let h='';for(let r=0;r<15;r++)for(let c=0;c<13;c++){const dk=GD[r][c]==='#';const st=r===0&&c===0,en=r===14&&c===11;h+=`<button class="gc${dk?' dk':''}${st?' st':''}${en?' en':''}" data-c="${c}" data-r="${r}" ${dk?'disabled tabindex="-1" aria-hidden="true"':`aria-label="Casilla ${c+1}, ${r+1}"`}></button>`}$('#grid').innerHTML=h;cell(0,0).textContent='T';cell(0,0).classList.add('on');gdraw();$('#amsg').textContent='';$('#chb').textContent=''}
+const cell=(c,r)=>$(`#grid [data-c="${c}"][data-r="${r}"]`);
+function gdraw(){let n=0;$('#gv').innerHTML=GW.map(([w],wi)=>[...w].map(ch=>{const done=n<gi;n++;return done?`<b>${ch}</b>`:'_'}).join('')).join(' ');
+ if(gi>=GP.length){$('#gnext').textContent='¡Completo!';return}const p=GP[gi];$('#gnext').textContent=`Toca la casilla donde va la letra “${p.ch}” de ${GW[p.wi][0]}.`}
+$('#grid').onclick=e=>{const b=e.target.closest('.gc');if(!b||b.disabled||gi>=GP.length)return;const p=GP[gi];
+ if(+b.dataset.c===p.c&&+b.dataset.r===p.r){b.textContent=p.ch;b.classList.add('on');b.classList.remove('hint');gi++;gdraw();$('#chb').textContent='';
+  if(gi===GP.length){$('#amsg').textContent='¡Lo lograste! El que confía en Dios nunca queda defraudado 🎉';if(!store.get('ld1-c',false)){store.set('ld1-c',true);add(3,'¡Completaste el acertijo de la grilla!')}}}
+ else if(!b.classList.contains('on')){b.classList.remove('bad');void b.offsetWidth;b.classList.add('bad')}};
+$('#greset').onclick=gstart;gstart();
+
+/* Misión */
+const D=[
+ ['Domingo',['<b>Lee</b> la historia “Servicio de espías”.','<b>Aprende:</b> empieza a aprender el versículo para memorizar.','<b>Canta</b> “Eres mi protector” (Himnario adventista para jóvenes, n.º 167) u otro himno que muestre confianza en Dios.','<b>Ora:</b> pídele a Dios que te muestre las mejores formas de seguirlo, aunque tengas que arriesgar algo.']],
+ ['Lunes',['<b>Lee</b> Números 13:1-25.','<b>Enlista:</b> haz una lista con los nombres de los espías.','<b>Ora</b> para estar siempre dispuesto a servir a Dios en todo lo que te pida.']],
+ ['Martes',['<b>Lee</b> Números 13:26-33.','<b>Haz</b> un acróstico con la palabra SERVICIO y relaciónalo con la lección (por ejemplo, la E puede ser “explorar la tierra”).','<b>Comparte</b> hoy con alguien el símbolo que hiciste en la Escuela Sabática, o dibuja un cuadro que represente tu servicio a Dios (como los dos hombres cargando el racimo de uvas en un palo).','<b>Aprende</b> el versículo para memorizar.','<b>Ora</b> para seguir a Dios con valentía.']],
+ ['Miércoles',['<b>Pide</b> a un adulto que te cuente una vez en que Dios le pidió hacer algo arriesgado.','<b>Planifica</b> para esta semana un proyecto de servicio que te saque de tu comodidad.','<b>Piensa</b> en lo lindo que se sentirá cuando Dios te llame a hacer algo que incluya un riesgo.','<b>Ora:</b> pídele a Dios paz y tranquilidad cuando te pida que lo sirvas.']],
+ ['Jueves',['<b>Dramatiza:</b> en el culto de la tarde, representen en familia la historia bíblica.','<b>Escribe</b> en tu diario de estudio de la Biblia cualquier preocupación que tengas por los riesgos de servir a Dios, y cuéntasela a él.','<b>Ora</b> y pide que Dios te guíe para escuchar su voz y servirle.']],
+ ['Viernes',['<b>Imagina</b> que eres uno de los espías y escribe una carta a alguien de tu familia contándole lo que viviste y cómo te sientes.','<b>Repasa:</b> repite el versículo para memorizar.','<b>Ora:</b> dale gracias a Dios por usarte en su servicio.']],
+ ['Sábado',['<b>Realiza</b> el acertijo de la semana (en esta página, “Confía en Jesús”).','<b>Comparte</b> en la Escuela Sabática lo que aprendiste.']]];
+let done=store.get('ld1-days',[]);
+function ddraw(){$('#days').innerHTML=D.map(([d,t],i)=>`<div class="day ${done.includes(i)?'done':''}"><h3>${d}</h3><ul style="margin:0;padding-left:18px;font-size:16px">${t.map(x=>`<li>${x}</li>`).join('')}</ul><button class="btn ${done.includes(i)?'ghost':''}" data-d="${i}">${done.includes(i)?'✓ ¡Hecho!':'Lo hice'}</button></div>`).join('');lk($('#days'))}
+$('#days').onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.d;if(done.includes(i)){done=done.filter(x=>x!==i);stars=Math.max(0,stars-2);store.set('ld1-stars',stars);paint()}else{done.push(i);add(2,`¡Misión del ${D[i][0].toLowerCase()} cumplida!`)}store.set('ld1-days',done);ddraw()};
+ddraw();
+
+/* Compartir */
+function sdraw(){$('#pto').textContent='¡Hola'+($('#sto').value?', '+$('#sto').value:'')+'!';$('#pmsg').textContent=$('#smsg').value;$('#pfrom').textContent=$('#sfrom').value?'Con cariño, '+$('#sfrom').value:''}
+['sto','smsg','sfrom'].forEach(id=>$('#'+id).addEventListener('input',sdraw));sdraw();
+$('#scopy').onclick=async()=>{const t=`${$('#pto').textContent}\n${$('#smsg').value}\n“Caleb hizo callar al pueblo ante Moisés, y dijo: ‘Subamos a conquistar esa tierra. Estoy seguro de que podremos hacerlo’” (Números 13:30).\n${$('#pfrom').textContent}`;try{await navigator.clipboard.writeText(t);$('#smsgok').textContent='¡Copiado!';if(!store.get('ld1-s',false)){store.set('ld1-s',true);add(2,'¡Como Caleb, animas a otros a confiar en Dios!')}}catch(e){$('#smsgok').textContent='No se pudo copiar; selecciona el texto de la tarjeta.'}};
+
+$('#fin').onclick=()=>{lamb.classList.add('pray');setTimeout(()=>lamb.classList.remove('pray'),2500);if(!store.get('ld1-fin',false)){store.set('ld1-fin',true);add(5,'¡Terminaste la lección! Con Dios, podemos hacerlo. 🍇')}else say('¡Amén! Que tengas una semana llena de valor para servir a Dios. 🐑')};
+
+['#inicio','#historia','#resumen .learn'].forEach(s=>document.querySelectorAll(s).forEach(lk));lk($('#days'));
+
+/* Ayudas y pistas */
+const HELP={v:['¿Cómo se juega? · Versículo','<p>Las palabras de Números 13:30 están mezcladas. Tócalas <b>en el orden correcto</b>, una por una, y el versículo se irá formando arriba.</p><p>Si tocas una palabra equivocada, se sacude. ¡No pasa nada, prueba otra!</p><p>¿Te trabaste? Toca <b>💡 Pista</b>: la primera vez te digo cómo empieza la palabra; la segunda, la ilumino para ti.</p>'],
+ o:['¿Cómo se juega? · Ordena la historia','<p>Usa <b>▲</b> para subir y <b>▼</b> para bajar cada suceso, hasta que queden en el orden en que pasaron.</p><p>Cuando creas que está listo, toca <b>¡Revisar!</b></p><p>Con <b>💡 Pista</b> te muestro cuál está fuera de lugar y cuál debería ir ahí.</p>'],
+ q:['¿Cómo se juega? · Preguntas','<p>Lee la pregunta y toca la respuesta que creas correcta. Verde es correcto; rojo, incorrecto.</p><p><b>💡 Pista</b>: la primera vez te recuerdo en qué parte de la historia está la respuesta; la segunda, quito una respuesta equivocada.</p>'],
+ c:['¿Cómo se juega? · Acertijo','<p>El versículo va escondido en la grilla, una letra por casilla. La <b>T</b> amarilla ya está puesta: tú vas tocando la casilla donde va cada letra que sigue.</p><p>Dentro de una palabra, las letras siguen en <b>línea recta</b> (arriba, abajo, a los costados o en diagonal). Entre una palabra y la siguiente puedes cambiar de dirección, pero la primera letra siempre queda <b>pegada</b> a la última de la palabra anterior.</p><p>Nunca uses las casillas oscuras. La última letra va en la casilla azul.</p><p><b>💡 Pista</b> hace brillar la casilla que sigue.</p>']};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-help]');if(b){const [t,x]=HELP[b.dataset.help];open(t,x)}});
+let vh=0;
+$('#vhint').onclick=()=>{if(vi>=V.length)return;const w=V[vi];vh++;document.querySelectorAll('.chip.hint').forEach(c=>c.classList.remove('hint'));
+ if(vh%2===1){const t=`La palabra que sigue empieza con “${w[0].toUpperCase()}” y tiene ${w.replace(/[,.]/g,'').length} letras.`;$('#vhb').textContent='💡 '+t;say(t)}
+ else{const c=[...document.querySelectorAll('.chip')].find(c=>!c.disabled&&c.dataset.w===w);if(c){c.classList.add('hint');c.scrollIntoView({block:'nearest',behavior:'smooth'})}$('#vhb').textContent='💡 ¡Mira la palabra que brilla!';say('¡Te ilumino la palabra que sigue! ✨')}};
+$('#vchips').addEventListener('click',()=>{vh=0;$('#vhb').textContent=''},true);
+$('#ohint').onclick=()=>{const i=ord.findIndex((k,j)=>k!==j);if(i<0){$('#ohb').textContent='💡 ¡Ya está todo en orden! Toca ¡Revisar!';return}
+ document.querySelectorAll('.order li').forEach((li,j)=>li.classList.toggle('hint',j===i));const t=`El suceso número ${i+1} no está en su lugar. Ahí va: “${EV[i]}”`;$('#ohb').textContent='💡 '+t;say('Mira el que brilla. '+t,8000)};
+$('#chint').onclick=()=>{if(gi>=GP.length){$('#chb').textContent='💡 ¡Ya completaste todo!';return}document.querySelectorAll('#grid .hint').forEach(x=>x.classList.remove('hint'));const p=GP[gi];const b=cell(p.c,p.r);b.classList.add('hint');const t=`La “${p.ch}” va en la casilla que brilla.`;$('#chb').textContent='💡 '+t;say(t)};
+
+/* Mascota: Orar, Leer, Conocer */
+const modal=$('#modal');
+function open(t,h){$('#mt').textContent=t;$('#mb').innerHTML=h;modal.hidden=false;$('#mclose').focus()}
+function close(){modal.hidden=true;lamb.classList.remove('pray');clearInterval(timer)}
+$('#mclose').onclick=close;modal.onclick=e=>{if(e.target===modal)close()};document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(!modal.hidden)close();else if(pet.classList.contains('open')){menu(false);bub.hidden=true;lamb.focus()}}});
+let timer;
+const PR={"gracias": ["Dar gracias", "Querido Dios, gracias porque eres más grande que cualquier gigante. Gracias por..."], "pedir": ["Pedir valor", "Señor, como Caleb, quiero ser valiente para servirte. Ayúdame con..."], "otros": ["Orar por alguien", "Padre celestial, te pido que ___ sienta tu valor y tu paz..."]};
+const READ=[["Números 13:1-2", "El Señor dijo a Moisés: «Envía a algunos de tus hombres a explorar la tierra de Canaán que estoy por entregar a los israelitas. De cada tribu enviarás a un líder que la represente».", "NVI"], ["Números 13:17-20", "Cuando Moisés los envió a explorar la tierra de Canaán, les dijo: «Suban por el Néguev, hasta llegar a la montaña. Exploren el país y fíjense cómo son sus habitantes, si son fuertes o débiles, muchos o pocos. Averigüen si la tierra en que viven es buena o mala y si sus ciudades son abiertas o amuralladas. Examinen el terreno y vean si es fértil o estéril y si tiene árboles o no. ¡Adelante! Traigan algunos frutos del país». Esa era la temporada en que maduran las primeras uvas.", "NVI"], ["Números 13:23", "Cuando llegaron al valle del arroyo Escol, cortaron una rama que tenía un solo racimo de uvas y entre dos lo llevaron colgado de una vara. También cortaron granadas e higos.", "NVI"], ["Números 13:25-27", "Al cabo de cuarenta días los doce hombres regresaron de explorar aquella tierra. Volvieron a Cades, en el desierto de Parán, que era donde estaban Moisés, Aarón y toda la comunidad israelita; presentaron a todos ellos un informe y les mostraron los frutos de esa tierra. Este fue el informe: —Fuimos al país al que nos enviaste, ¡y por cierto que allí abundan la leche y la miel! Aquí pueden ver sus frutos.", "NVI"], ["Números 13:30", "Caleb hizo callar al pueblo ante Moisés y dijo: —Subamos a conquistar esa tierra. Estoy seguro de que podremos hacerlo.", "NVI"], ["Romanos 10:11", "Todo aquel que confíe en él no será jamás defraudado.", "del folleto"]];
+const KNOW=[["Dios nos llama", "Eligió a doce hombres comunes para una misión especial. También tiene una misión para ti."], ["Dios cumple sus promesas", "Había prometido una tierra buena, y los espías comprobaron que allí abundaban la leche y la miel (Números 13:27)."], ["Dios es más grande", "Los gigantes de Hebrón parecían enormes, pero nada es demasiado grande para Dios."], ["Dios da valor", "Caleb confiaba en Dios; por eso pudo decir: “¡Podemos hacerlo!” (Números 13:30)."], ["Dios no defrauda", "El que confía en él no será jamás defraudado (Romanos 10:11)."]];
+let readSeen=store.get('ld1-read',[]),knowSeen=store.get('ld1-know',[]);
+document.querySelector('.acts').onclick=e=>{const m=e.target.closest('.act')?.dataset.m;if(!m)return;menu(false);
+ if(m==='orar'){open('🙏 Hablemos con Dios',`<p>¿Cómo quieres orar hoy?</p><div class="flip">${Object.entries(PR).map(([k,v])=>`<button class="fc" data-p="${k}">${v[0]}</button>`).join('')}</div><div id="pz"></div>`);
+  $('#mb').onclick=ev=>{const b=ev.target.closest('[data-p]');if(b){lamb.classList.add('pray');let s=30;$('#pz').innerHTML=`<p style="margin-top:14px"><b>Puedes empezar así:</b><br><i>${PR[b.dataset.p][1]}</i></p><p>Cierra los ojos y habla con Dios con tus propias palabras. Copito ora contigo.</p><div class="ring" id="pt">${s}</div><button class="btn" id="amen" style="width:100%">Amén</button>`;clearInterval(timer);timer=setInterval(()=>{s--;const el=$('#pt');if(el)el.textContent=s>0?s:'🙏';if(s<=0)clearInterval(timer)},1000);
+   $('#amen').onclick=()=>{close();add(3,'¡Amén! A Dios le encanta escucharte.')}}}}
+ if(m==='leer'){const i=readSeen.length%READ.length;const [r,t,vv]=READ[i];open('📖 Leamos la Biblia',`<p class="lbl">${r} (${vv||'NRV 2000'})</p><p class="verse">${t}</p><p>Léelo en voz alta. ¿Qué palabra te gustó más?</p><button class="btn" id="rd" style="width:100%">¡Lo leí!</button>`);
+  $('#rd').onclick=()=>{readSeen.push(i);store.set('ld1-read',readSeen);close();add(2,`¡Leíste ${r}! Vuelve a tocar 📖 para el siguiente.`)}}
+ if(m==='conocer'){open('✨ ¿Cómo es Dios?',`<p>Toca cada tarjeta para descubrir algo de Dios en esta historia.</p><div class="flip">${KNOW.map(([a,b],i)=>`<button class="fc" data-k="${i}"><b>${knowSeen.includes(i)?'✓ ':''}${a}</b><span ${knowSeen.includes(i)?'':'hidden'}><br>${b}</span></button>`).join('')}</div>`);lk($('#mb'));
+  $('#mb').onclick=ev=>{const b=ev.target.closest('[data-k]');if(!b)return;const i=+b.dataset.k;b.querySelector('span').hidden=false;if(!knowSeen.includes(i)){knowSeen.push(i);store.set('ld1-know',knowSeen);b.querySelector('b').textContent='✓ '+KNOW[i][0];add(1,KNOW[i][0]+'.')}}}
+};
+setTimeout(()=>bub.hidden=true,9000);
+}
+</script>
+</body>
+</html>
